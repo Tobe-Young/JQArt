@@ -247,6 +247,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5208131210930883160}
   - component: {fileID: 8226243470952200001}
+  - component: {fileID: 1192984273833433904}
   m_Layer: 31
   m_Name: BattleOnlineArena
   m_TagString: Untagged
@@ -275,6 +276,62 @@ Transform:
   - {fileID: 6623603321288715496}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8226243470952200001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6746374917505810593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6782111a34f846afa98b00819a8e49d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stage: {fileID: 11400000, guid: a1f07c0dc5a65bf197b3e8cfb129a7b7, type: 2}
+  characterAnimation: {fileID: 11400000, guid: 055712d0d1151684fb7e12a54e717e7e, type: 2}
+  skyTemplate: {fileID: 2100000, guid: 21ad41ee638053de89f3170ac2696cc1, type: 2}
+  characterHeight: 2
+  characterFacingYaw: -100
+--- !u!114 &1192984273833433904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6746374917505810593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca37bd38034e49246ab11ed0917e6786, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  library:
+  - skillId: common-basic-heal
+    prefab: {fileID: 4307300628118144764, guid: c448913d9914c5742b598b21f9b8721e, type: 3}
+  - skillId: common-basic-defense
+    prefab: {fileID: 5839546278092674105, guid: 39ddacd956aacf7419afa1d9e60029ca, type: 3}
+  - skillId: common-basic-attack
+    prefab: {fileID: 8771906048622093807, guid: f32f761837070a442b193767b68e5f3c, type: 3}
+  - skillId: common-basic-agility
+    prefab: {fileID: 6054655521544564237, guid: a0ca790129f4fa84296d7c7e5ea25a2d, type: 3}
+  - skillId: common-intermediate-heal
+    prefab: {fileID: 5131017364467703558, guid: 95145f760d04c0241a7bf6b59aab9302, type: 3}
+  - skillId: common-intermediate-defense
+    prefab: {fileID: 3511656373608260050, guid: 44c2fb13dea75074cb0f1a51620e1c3c, type: 3}
+  - skillId: common-intermediate-attack
+    prefab: {fileID: 1480666823843970707, guid: b5fd3618061fd69488bb62e201ce4baa, type: 3}
+  - skillId: common-intermediate-agility
+    prefab: {fileID: 3452554317942795575, guid: 5ed11e54c2e259a44bef8b83427a0b85, type: 3}
+  - skillId: common-advanced-heal
+    prefab: {fileID: 2409316549670642059, guid: 0eb8dd531a174df4d910c092ae63d1d3, type: 3}
+  - skillId: common-advanced-defense
+    prefab: {fileID: 5774103969659641080, guid: 960065e47cd7c8140bf455d9b4b037bf, type: 3}
+  - skillId: common-advanced-attack
+    prefab: {fileID: 7392570499092005911, guid: 21ecce287516c8b498c15e5318b664fc, type: 3}
+  - skillId: common-advanced-agility
+    prefab: {fileID: 5581599421846151556, guid: b2639d2d39751e042bede9f2c16f7259, type: 3}
+  - skillId: common-guard
+    prefab: {fileID: 5839546278092674105, guid: 39ddacd956aacf7419afa1d9e60029ca, type: 3}
 --- !u!1 &7654471070032542355
 GameObject:
   m_ObjectHideFlags: 0
@@ -463,20 +520,3 @@ Light:
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
   m_ShadowAngle: 0
---- !u!114 &8226243470952200001
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6746374917505810593}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6782111a34f846afa98b00819a8e49d7, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
-  stage: {fileID: 11400000, guid: a1f07c0dc5a65bf197b3e8cfb129a7b7, type: 2}
-  characterAnimation: {fileID: 11400000, guid: 055712d0d1151684fb7e12a54e717e7e, type: 2}
-  skyTemplate: {fileID: 2100000, guid: 21ad41ee638053de89f3170ac2696cc1, type: 2}
-  characterHeight: 2
-  characterFacingYaw: -100
