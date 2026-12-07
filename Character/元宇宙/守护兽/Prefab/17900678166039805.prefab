@@ -5455,7 +5455,7 @@ PrefabInstance:
     - target: {fileID: 5866666021909216657, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
       propertyPath: m_Controller
       value: 
-      objectReference: {fileID: 9100000, guid: b06503c08e5e1ec459a60e127b09491d, type: 2}
+      objectReference: {fileID: 9100000, guid: b347af2ebbf0bf54f81948d5034d0040, type: 2}
     - target: {fileID: 5866666021909216657, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
       propertyPath: m_ApplyRootMotion
       value: 0
@@ -5499,6 +5499,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1461076335475842528}
   m_SourcePrefab: {fileID: 100100000, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
+--- !u!4 &1111846946158965640 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1686076462441692164, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
+  m_PrefabInstance: {fileID: 1731695027569266572}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1497832401049400029 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
@@ -5516,7 +5521,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9dbdad8aad244ef683b57e2f574f543a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  attackClip: {fileID: 0}
+  attackClip: {fileID: 7400000, guid: d603c2937a92f744bbfd9d4880b4c256, type: 2}
+  locomotionState: Blend Tree
+  framingAnchor: {fileID: 1111846946158965640}
 --- !u!4 &2270533355599489127 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 13f0dd28b0f57b24f99e5e958625c75c, type: 3}
