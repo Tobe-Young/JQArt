@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8c306b074e6e34fab8073add33e62e, type: 3}
+  m_Name: zombie
+  m_EditorClassIdentifier: 
+  driver: 1
+  controller: {fileID: 9100000, guid: 648fc8d0f0f17471b9c5f5d19097475f, type: 2}
+  avatar: {fileID: 0}
+  actions:
+  - action: Idle
+    clip: {fileID: 7400000, guid: 11d957d9120504be687c01ccddd05dec, type: 2}
+    state: Idle
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: Attack
+    clip: {fileID: 7400000, guid: 423f6db6c65f340bd822dc6bc6cdcd26, type: 2}
+    state: Attack
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Run
+    clip: {fileID: 7400000, guid: a0d4c540a290e4e7c936ed70ebe3bd2b, type: 2}
+    state: Run
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: Hit
+    clip: {fileID: 7400000, guid: 572723a13380f409aa60f94b5a8d6444, type: 2}
+    state: Hit
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Defeat
+    clip: {fileID: 7400000, guid: be46d5907fe3f4182a8054539d9458f0, type: 2}
+    state: Defeat
+    duration: 1
+    loop: 0
+    terminal: 1
