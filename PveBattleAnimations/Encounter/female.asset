@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8c306b074e6e34fab8073add33e62e, type: 3}
+  m_Name: female
+  m_EditorClassIdentifier: 
+  driver: 1
+  controller: {fileID: 9100000, guid: dec26be218a94480e905e7781b730c49, type: 2}
+  avatar: {fileID: 0}
+  actions:
+  - action: Idle
+    clip: {fileID: 7400000, guid: 151f79fc4b65af14296722e247d1a9d7, type: 2}
+    state: Idle
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: Attack
+    clip: {fileID: 7400000, guid: 5cc71e5baaca74a9a80d3a9b77a55989, type: 2}
+    state: Attack
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Hit
+    clip: {fileID: 7400000, guid: 0a62e25c6d2455b43a5da3a3d39893d4, type: 2}
+    state: Hit
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Defeat
+    clip: {fileID: 7400000, guid: 250279621d8095c4dbede95e5cd4ff4c, type: 2}
+    state: Defeat
+    duration: 1
+    loop: 0
+    terminal: 1
+  - action: Down
+    clip: {fileID: 7400000, guid: f41b22c8d4bf3c6429bf60ae50b97b24, type: 2}
+    state: Down
+    duration: 1
+    loop: 1
+    terminal: 1
+  - action: Skill
+    clip: {fileID: 7400000, guid: 724b0c2cf492540ef89f1b9279ef151c, type: 2}
+    state: Skill
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Defend
+    clip: {fileID: 7400000, guid: bbee740afaf8142baa976ffe86ce9eb4, type: 2}
+    state: Defend
+    duration: 1
+    loop: 0
+    terminal: 0
