@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8c306b074e6e34fab8073add33e62e, type: 3}
+  m_Name: qihua
+  m_EditorClassIdentifier: 
+  driver: 1
+  controller: {fileID: 9100000, guid: 8da721c589a8b30498e88f087171273b, type: 2}
+  avatar: {fileID: 0}
+  actions:
+  - action: Attack
+    clip: {fileID: 7400000, guid: 017b5b0c3e70de745a7af8016b2f9f0b, type: 2}
+    state: Attack
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Hit
+    clip: {fileID: 7400000, guid: 31d7ac6d2a0b77f46a8b8dea1d795b00, type: 2}
+    state: Hit
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Defeat
+    clip: {fileID: 7400000, guid: 462f03c983aa6ab47b3dc8d07705c30c, type: 2}
+    state: Defeat
+    duration: 1
+    loop: 0
+    terminal: 1
+  - action: Down
+    clip: {fileID: 7400000, guid: 412b216256f942449a5443d547031eba, type: 2}
+    state: Down
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: StandUp
+    clip: {fileID: 7400000, guid: 7fb60263d8f05d849a9aeac25ce2dec9, type: 2}
+    state: StandUp
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Skill
+    clip: {fileID: 7400000, guid: 4301670b6737e7b4f9aae2a6e9040a18, type: 2}
+    state: Skill
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Defend
+    clip: {fileID: 7400000, guid: dbe90a8d94d93ca4abfad48cdd8c6fb4, type: 2}
+    state: Defend
+    duration: 1
+    loop: 0
+    terminal: 0
+  - action: Idle
+    clip: {fileID: 7400000, guid: a275a1f4f3f20a04781aa5a274c45957, type: 2}
+    state: Idle
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: Run
+    clip: {fileID: 7400000, guid: 1c4ed86868796fe4f891895e8485519f, type: 2}
+    state: Run
+    duration: 1
+    loop: 1
+    terminal: 0
+  - action: HeavyHit
+    clip: {fileID: 0}
+    state: HeavyHit
+    duration: 2.2333336
+    loop: 0
+    terminal: 0
