@@ -1045,6 +1045,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8369979920025854349}
   - component: {fileID: 5059401621818848784}
+  - component: {fileID: 3833539228282513091}
   m_Layer: 0
   m_Name: 17521305521554458
   m_TagString: Untagged
@@ -1094,6 +1095,44 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3833539228282513091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5059401621818848791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  style: 5
+  animator: {fileID: 5059401621818848784}
+  spine: {fileID: 1188332414528055404}
+  head: {fileID: 794514055660278766}
+  left: {fileID: 9177638932783937576}
+  right: {fileID: 2293162346912523554}
+  leftElbow: {fileID: 850883666446151784}
+  rightElbow: {fileID: 1941507179583037273}
+  tail:
+  - {fileID: 6206956684638843750}
+  - {fileID: 5800384231443476862}
+  - {fileID: 464415088470231440}
+  - {fileID: 7866370600291138736}
+  - {fileID: 4962366279693986415}
+  - {fileID: 7199004258135248853}
+  - {fileID: 910999956510157738}
+  - {fileID: 5975992577763911156}
+  - {fileID: 1702609324530232387}
+  floatingRoot: {fileID: 5765169226962645495}
+  cadence: 0.84
+  lean: -4
+  twist: -11
+  lift: 13
+  reach: 19
+  sweep: -19
+  tailArc: 6
 --- !u!1 &5283558432418468038
 GameObject:
   m_ObjectHideFlags: 0
