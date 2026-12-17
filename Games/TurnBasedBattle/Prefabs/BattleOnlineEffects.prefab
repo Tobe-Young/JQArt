@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6746374917505810593
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5208131210930883160}
+  - component: {fileID: 1192984273833433904}
+  m_Layer: 31
+  m_Name: BattleOnlineEffects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5208131210930883160
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6746374917505810593}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1192984273833433904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6746374917505810593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca37bd38034e49246ab11ed0917e6786, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  library:
+  - skillId: common-basic-heal
+    prefab: {fileID: 4307300628118144764, guid: c448913d9914c5742b598b21f9b8721e, type: 3}
+  - skillId: common-basic-defense
+    prefab: {fileID: 5839546278092674105, guid: 39ddacd956aacf7419afa1d9e60029ca, type: 3}
+  - skillId: common-basic-attack
+    prefab: {fileID: 8771906048622093807, guid: f32f761837070a442b193767b68e5f3c, type: 3}
+  - skillId: common-basic-agility
+    prefab: {fileID: 6054655521544564237, guid: a0ca790129f4fa84296d7c7e5ea25a2d, type: 3}
+  - skillId: common-intermediate-heal
+    prefab: {fileID: 5131017364467703558, guid: 95145f760d04c0241a7bf6b59aab9302, type: 3}
+  - skillId: common-intermediate-defense
+    prefab: {fileID: 3511656373608260050, guid: 44c2fb13dea75074cb0f1a51620e1c3c, type: 3}
+  - skillId: common-intermediate-attack
+    prefab: {fileID: 1480666823843970707, guid: b5fd3618061fd69488bb62e201ce4baa, type: 3}
+  - skillId: common-intermediate-agility
+    prefab: {fileID: 3452554317942795575, guid: 5ed11e54c2e259a44bef8b83427a0b85, type: 3}
+  - skillId: common-advanced-heal
+    prefab: {fileID: 2409316549670642059, guid: 0eb8dd531a174df4d910c092ae63d1d3, type: 3}
+  - skillId: common-advanced-defense
+    prefab: {fileID: 5774103969659641080, guid: 960065e47cd7c8140bf455d9b4b037bf, type: 3}
+  - skillId: common-advanced-attack
+    prefab: {fileID: 7392570499092005911, guid: 21ecce287516c8b498c15e5318b664fc, type: 3}
+  - skillId: common-advanced-agility
+    prefab: {fileID: 5581599421846151556, guid: b2639d2d39751e042bede9f2c16f7259, type: 3}
+  - skillId: common-guard
+    prefab: {fileID: 5839546278092674105, guid: 39ddacd956aacf7419afa1d9e60029ca, type: 3}
+  - skillId: impact-wood
+    prefab: {fileID: 4875905931087440317, guid: 33ba3b46c53503941bedc8693a4edd50, type: 3}
+  - skillId: impact-earth
+    prefab: {fileID: 3638823470570709227, guid: 1a40db2f93de98c4ea566a8802a68ca1, type: 3}
+  - skillId: impact-water
+    prefab: {fileID: 1271570987734227258, guid: b7e8dd158f58d564bbbcc5786dcc0777, type: 3}
+  - skillId: impact-metal
+    prefab: {fileID: 5314753519687403461, guid: b0d09cd337fe2324d8e56b413d5b950f, type: 3}
+  - skillId: impact-fire
+    prefab: {fileID: 8617119691112986764, guid: 723a32f92df76244f8cb4ce903715c63, type: 3}
