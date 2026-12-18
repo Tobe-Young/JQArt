@@ -7,12 +7,11 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
-[InitializeOnLoad]
 public static class SpiritCatVfxBuilderV3
 {
     const string AssetRoot = "Assets/Arts/Character/元宇宙/人物/幽狸/灵猫特效_v3";
-    const string WorkRoot = "C:/Users/Administrator/Documents/Codex/2026-12-04/g/work";
-    const string OutputRoot = "C:/Users/Administrator/Documents/Codex/2026-12-04/g/outputs";
+    static string OutputRoot => Path.Combine(Directory.GetParent(Application.dataPath).FullName, "Artifacts", "SpiritCatVfxV3");
+    static string WorkRoot => Path.Combine(OutputRoot, "Inspection");
     const string RootName = "灵猫粒子特效_30FPS";
     static ParticleSystem[] previewSystems;
     static double previousTime;
@@ -35,12 +34,6 @@ public static class SpiritCatVfxBuilderV3
         public int[] liveParticleCounts;
         public float[] simulationTimes;
         public string[] sequenceTimings;
-    }
-
-    static SpiritCatVfxBuilderV3()
-    {
-        EditorApplication.delayCall += Inspect;
-        EditorApplication.update += UpdatePreview;
     }
 
     static Transform FindParent()
@@ -289,6 +282,8 @@ public static class SpiritCatVfxBuilderV3
         foreach (var ps in previewSystems) ps.Simulate(1f/30f,false,true,false);
         previousTime = previewStarted = EditorApplication.timeSinceStartup;
         lastReport = 0;
+        EditorApplication.update -= UpdatePreview;
+        EditorApplication.update += UpdatePreview;
     }
 
     [MenuItem("Tools/Spirit Cat VFX/Fit Effects Below Ceiling %#F10")]
@@ -319,7 +314,11 @@ public static class SpiritCatVfxBuilderV3
     }
 
     [MenuItem("Tools/Spirit Cat VFX/Stop Scene Preview")]
-    public static void StopPreview() { previewSystems = null; }
+    public static void StopPreview()
+    {
+        EditorApplication.update -= UpdatePreview;
+        previewSystems = null;
+    }
 
     [MenuItem("Tools/Spirit Cat VFX/Set Cat Loops To One Second %#F11")]
     public static void SetCatLoopsToOneSecond()
@@ -354,7 +353,7 @@ public static class SpiritCatVfxBuilderV3
             }
             Directory.CreateDirectory(OutputRoot+"/灵猫1秒循环");
             File.WriteAllText(OutputRoot+"/灵猫1秒循环/修改前参数.json",JsonUtility.ToJson(Collect("before-retime"),true));
-            previewSystems=null;
+            StopPreview();
             Undo.IncrementCurrentGroup();
             int undoGroup=Undo.GetCurrentGroup();
             Undo.SetCurrentGroupName("Set Spirit Cats To One Second");
@@ -411,11 +410,26 @@ public static class SpiritCatVfxBuilderV3
 
     static void UpdatePreview()
     {
-        if (previewSystems == null || EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling) return;
+        if (EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling)
+        {
+            StopPreview();
+            return;
+        }
         double now = EditorApplication.timeSinceStartup;
         float dt = Mathf.Clamp((float)(now-previousTime),0,.1f);
         previousTime = now;
-        foreach (var ps in previewSystems) if (ps != null) ps.Simulate(dt,false,false,false);
+        bool active = false;
+        foreach (var ps in previewSystems)
+        {
+            if (ps == null) continue;
+            active = true;
+            ps.Simulate(dt,false,false,false);
+        }
+        if (!active)
+        {
+            StopPreview();
+            return;
+        }
         SceneView.RepaintAll();
         if (now-lastReport>2)
         {
