@@ -36,7 +36,7 @@ Shader "Wasteland/Violet Rift Volume"
             Tags { "LightMode"="SRPDefaultUnlit" }
             Cull Front
             ZWrite Off
-            ZTest Always
+            ZTest LEqual
             Blend One OneMinusSrcAlpha
             HLSLPROGRAM
             #pragma target 3.5
@@ -131,14 +131,14 @@ void veil(float3 p, float3 stepVector, float radius, float angle, float clock,
 }
 
 // Returns premultiplied linear radiance and opacity.
-float4 traceRift(float3 origin, float3 direction, float farLimit, float clock)
+float4 traceRift(float3 origin, float3 direction, float farLimit, float clock, out float entry)
 {
     float3 safeDir = float3(direction.x>=0?1:-1,direction.y>=0?1:-1,direction.z>=0?1:-1)
         * max(abs(direction),0.000001);
     float3 a=(float3(-1.65,-1.65,-0.98)-origin)/safeDir;
     float3 b=(float3(1.65,1.65,0.98)-origin)/safeDir;
     float3 low=min(a,b),high=max(a,b);
-    float entry=max(0.0,max(low.x,max(low.y,low.z)));
+    entry=max(0.0,max(low.x,max(low.y,low.z)));
     float finish=min(farLimit,min(high.x,min(high.y,high.z)));
     if(finish<=entry) return 0;
     int count=(int)clamp(_Steps,32.0,96.0);
@@ -249,7 +249,7 @@ float4 traceRift(float3 origin, float3 direction, float farLimit, float clock)
                 return o;
             }
 
-            float4 frag(FragmentInput i) : SV_Target
+            float4 frag(FragmentInput i, out float frontDepth : SV_Depth) : SV_Target
             {
                 float3 dirWS=-GetWorldSpaceNormalizeViewDir(i.world);
                 float3 toRift=float3(3.30,3.30,4.0*1.36/_Thickness);
@@ -272,7 +272,19 @@ float4 traceRift(float3 origin, float3 direction, float farLimit, float clock)
                     float3 surface=ComputeWorldSpacePosition(uv,depth,UNITY_MATRIX_I_VP);
                     farLimit=min(farLimit,(eyeDist+dot(surface-i.world,dirWS))*factor);
                 }
-                return traceRift(origin,dir,farLimit,_Time.y);
+                float entry;
+                float4 color=traceRift(origin,dir,farLimit,_Time.y,entry);
+                // The proxy renders its back faces, but depth testing must start at the
+                // front of the ray segment. An opaque wall in front still wins when
+                // the camera has no depth texture. Sampled depth clips inside the rift.
+                float3 front=i.world+dirWS*(max(entry/factor,0.001)-eyeDist);
+                float4 frontCS=TransformWorldToHClip(front);
+                float deviceZ=frontCS.z/max(frontCS.w,0.00001);
+                #if !UNITY_REVERSED_Z
+                    deviceZ=(deviceZ-UNITY_NEAR_CLIP_VALUE)/(1.0-UNITY_NEAR_CLIP_VALUE);
+                #endif
+                frontDepth=saturate(deviceZ);
+                return color;
             }
             ENDHLSL
         }
