@@ -165,6 +165,7 @@ GameObject:
   - component: {fileID: 5208131210930883160}
   - component: {fileID: 8226243470952200001}
   - component: {fileID: 1192984273833433904}
+  - component: {fileID: 6540489322838660337}
   m_Layer: 31
   m_Name: BattleOnlineArena
   m_TagString: Untagged
@@ -213,6 +214,11 @@ MonoBehaviour:
   followingMaxDistance: 28
   zoomSensitivity: 1.8
   guardOpeningPitch: 34
+  jiaochongScale: 1.16
+  zombieScale: 0.82
+  entranceSeconds: 2.8
+  entranceSweep: 128
+  entranceElevation: 32
 --- !u!114 &1192984273833433904
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -226,3 +232,607 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   library: []
+--- !u!114 &6540489322838660337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6746374917505810593}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9b95092d3684cb89fb0546431d6584b, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  combos:
+  - model: 17522929017931487
+    first: 0
+    second: 1
+    third: 0
+    southpaw: 1
+  - model: 17550710793835801
+    first: 3
+    second: 3
+    third: 1
+    southpaw: 0
+  - model: 17775512670163769
+    first: 1
+    second: 1
+    third: 1
+    southpaw: 0
+  - model: 17780616529927669
+    first: 4
+    second: 2
+    third: 3
+    southpaw: 1
+  - model: 17757046920125458
+    first: 4
+    second: 3
+    third: 2
+    southpaw: 0
+  - model: 17824471074224286
+    first: 1
+    second: 4
+    third: 0
+    southpaw: 0
+  - model: 17824472502569437
+    first: 0
+    second: 3
+    third: 1
+    southpaw: 1
+  - model: 1764299856398772
+    first: 4
+    second: 2
+    third: 0
+    southpaw: 0
+  - model: 17824469449299696
+    first: 3
+    second: 4
+    third: 1
+    southpaw: 0
+  - model: 17642998465655607
+    first: 2
+    second: 1
+    third: 2
+    southpaw: 1
+  - model: 17824645616041496
+    first: 1
+    second: 2
+    third: 1
+    southpaw: 0
+  - model: 17649177959865202
+    first: 3
+    second: 0
+    third: 3
+    southpaw: 0
+  - model: 17519469895174216
+    first: 0
+    second: 0
+    third: 0
+    southpaw: 1
+  - model: 17520311704298656
+    first: 2
+    second: 3
+    third: 0
+    southpaw: 0
+  - model: 1752989407081603
+    first: 3
+    second: 1
+    third: 0
+    southpaw: 0
+  - model: 17547093789166037
+    first: 2
+    second: 3
+    third: 1
+    southpaw: 1
+  - model: 17612721102478407
+    first: 1
+    second: 1
+    third: 3
+    southpaw: 0
+  - model: 17619073573373116
+    first: 0
+    second: 0
+    third: 1
+    southpaw: 0
+  - model: 17619074564433819
+    first: 1
+    second: 0
+    third: 2
+    southpaw: 1
+  - model: 17619081884257498
+    first: 4
+    second: 0
+    third: 3
+    southpaw: 0
+  - model: 17630892163876887
+    first: 1
+    second: 3
+    third: 0
+    southpaw: 0
+  - model: 17630893785274537
+    first: 0
+    second: 1
+    third: 2
+    southpaw: 1
+  - model: 17630895572433606
+    first: 2
+    second: 2
+    third: 0
+    southpaw: 0
+  - model: 17642999200058958
+    first: 4
+    second: 0
+    third: 2
+    southpaw: 0
+  - model: 17648120774425122
+    first: 0
+    second: 4
+    third: 3
+    southpaw: 1
+  - model: 17649177584887169
+    first: 2
+    second: 0
+    third: 0
+    southpaw: 0
+  - model: 17649177882871171
+    first: 3
+    second: 4
+    third: 3
+    southpaw: 0
+  - model: 1765963878838895
+    first: 3
+    second: 2
+    third: 3
+    southpaw: 1
+  - model: 17708645752813371
+    first: 2
+    second: 4
+    third: 1
+    southpaw: 1
+  - model: 17722433852807586
+    first: 2
+    second: 0
+    third: 1
+    southpaw: 0
+  - model: 17721814626517422
+    first: 3
+    second: 1
+    third: 1
+    southpaw: 1
+  - model: 17721814535603711
+    first: 0
+    second: 1
+    third: 3
+    southpaw: 0
+  - model: 17721813903996865
+    first: 3
+    second: 3
+    third: 3
+    southpaw: 0
+  - model: 1772181404668683
+    first: 4
+    second: 2
+    third: 1
+    southpaw: 1
+  - model: 17744082424325176
+    first: 1
+    second: 0
+    third: 3
+    southpaw: 0
+  - model: 17744085494964621
+    first: 2
+    second: 4
+    third: 3
+    southpaw: 0
+  - model: 17774619542307858
+    first: 0
+    second: 2
+    third: 0
+    southpaw: 1
+  - model: 1778728896031239
+    first: 1
+    second: 4
+    third: 1
+    southpaw: 1
+  - model: 17788409486986583
+    first: 0
+    second: 1
+    third: 1
+    southpaw: 0
+  - model: 17798476766365969
+    first: 3
+    second: 0
+    third: 2
+    southpaw: 1
+  - model: 17805422973301548
+    first: 4
+    second: 1
+    third: 0
+    southpaw: 0
+  - model: 17805426383188208
+    first: 1
+    second: 4
+    third: 2
+    southpaw: 0
+  - model: 17824467934575361
+    first: 1
+    second: 1
+    third: 0
+    southpaw: 1
+  - model: 17829049234677585
+    first: 3
+    second: 2
+    third: 1
+    southpaw: 0
+  - model: 17865136300675082
+    first: 2
+    second: 0
+    third: 2
+    southpaw: 0
+  - model: 17921437168613183
+    first: 3
+    second: 1
+    third: 2
+    southpaw: 1
+  - model: 17921582470459605
+    first: 0
+    second: 0
+    third: 2
+    southpaw: 0
+  - model: 17521305521554458
+    first: 1
+    second: 3
+    third: 1
+    southpaw: 0
+  - model: 17708656765733430
+    first: 3
+    second: 1
+    third: 3
+    southpaw: 1
+  - model: 17710588467493862
+    first: 0
+    second: 3
+    third: 2
+    southpaw: 0
+  - model: 17710589360746462
+    first: 2
+    second: 4
+    third: 0
+    southpaw: 0
+  - model: 17710590750624393
+    first: 0
+    second: 2
+    third: 1
+    southpaw: 1
+  - model: 17710591392871126
+    first: 4
+    second: 4
+    third: 3
+    southpaw: 0
+  - model: 17751249659264805
+    first: 1
+    second: 2
+    third: 0
+    southpaw: 0
+  - model: 17792720015237319
+    first: 4
+    second: 0
+    third: 1
+    southpaw: 1
+  - model: 17792720932736320
+    first: 2
+    second: 2
+    third: 2
+    southpaw: 0
+  - model: 17835777699066398
+    first: 0
+    second: 2
+    third: 3
+    southpaw: 0
+  - model: 17852967920816408
+    first: 0
+    second: 3
+    third: 0
+    southpaw: 1
+  - model: 17852969095403165
+    first: 2
+    second: 2
+    third: 3
+    southpaw: 0
+  - model: 17884156528347743
+    first: 1
+    second: 4
+    third: 3
+    southpaw: 0
+  - model: 17938485740043116
+    first: 4
+    second: 3
+    third: 0
+    southpaw: 1
+  - model: 17938486699444920
+    first: 0
+    second: 2
+    third: 2
+    southpaw: 0
+  - model: 17938489064264570
+    first: 4
+    second: 1
+    third: 1
+    southpaw: 1
+  - model: 17938489908429450
+    first: 2
+    second: 1
+    third: 3
+    southpaw: 1
+  - model: 17523219688638249
+    first: 1
+    second: 0
+    third: 0
+    southpaw: 0
+  - model: 17938605805809428
+    first: 1
+    second: 0
+    third: 1
+    southpaw: 0
+  gestures:
+  - model: 17883186487731456
+    guard: 1
+    spell: 5
+    cheer: 3
+    flourish: 0
+  - model: 17774621407605228
+    guard: 5
+    spell: 4
+    cheer: 1
+    flourish: 0
+  - model: 17685512162743586
+    guard: 0
+    spell: 2
+    cheer: 4
+    flourish: 0
+  - model: 17637069151978918
+    guard: 2
+    spell: 0
+    cheer: 0
+    flourish: 0
+  - model: 17787556746943710
+    guard: 3
+    spell: 7
+    cheer: 7
+    flourish: 0
+  - model: 17763919747928192
+    guard: 6
+    spell: 6
+    cheer: 2
+    flourish: 0
+  - model: 17625041854688890
+    guard: 7
+    spell: 3
+    cheer: 5
+    flourish: 0
+  - model: 17935996199706143
+    guard: 4
+    spell: 1
+    cheer: 6
+    flourish: 0
+  - model: 17817786557515169
+    guard: 6
+    spell: 4
+    cheer: 0
+    flourish: 1
+  - model: 17625117335625855
+    guard: 5
+    spell: 7
+    cheer: 5
+    flourish: 1
+  - model: 1783577880008996
+    guard: 3
+    spell: 3
+    cheer: 1
+    flourish: 1
+  - model: 17841704825618364
+    guard: 4
+    spell: 2
+    cheer: 6
+    flourish: 1
+  - model: 17525540280678202
+    guard: 1
+    spell: 5
+    cheer: 2
+    flourish: 1
+  - model: 17890955157002475
+    guard: 2
+    spell: 6
+    cheer: 3
+    flourish: 1
+  - model: 17710393841718844
+    guard: 7
+    spell: 1
+    cheer: 7
+    flourish: 1
+  - model: 17890952386806449
+    guard: 0
+    spell: 0
+    cheer: 4
+    flourish: 1
+  - model: 17522160760263368
+    guard: 3
+    spell: 6
+    cheer: 7
+    flourish: 2
+  - model: 17725229805509945
+    guard: 5
+    spell: 7
+    cheer: 2
+    flourish: 2
+  - model: 17876245759453581
+    guard: 7
+    spell: 1
+    cheer: 3
+    flourish: 2
+  - model: 17921591107069281
+    guard: 6
+    spell: 4
+    cheer: 0
+    flourish: 2
+  - model: 17774620579921925
+    guard: 0
+    spell: 3
+    cheer: 1
+    flourish: 2
+  - model: 17624365180719663
+    guard: 1
+    spell: 5
+    cheer: 6
+    flourish: 2
+  - model: 17890950188445813
+    guard: 2
+    spell: 0
+    cheer: 4
+    flourish: 2
+  - model: 17582503177237116
+    guard: 4
+    spell: 2
+    cheer: 5
+    flourish: 2
+  - model: 17649189404158501
+    guard: 4
+    spell: 1
+    cheer: 6
+    flourish: 3
+  - model: 17866798295519574
+    guard: 1
+    spell: 3
+    cheer: 2
+    flourish: 3
+  - model: 17746080607599100
+    guard: 3
+    spell: 7
+    cheer: 7
+    flourish: 3
+  - model: 17710385758263065
+    guard: 2
+    spell: 0
+    cheer: 4
+    flourish: 3
+  - model: 17762250574578362
+    guard: 6
+    spell: 6
+    cheer: 0
+    flourish: 3
+  - model: 17763920596249576
+    guard: 5
+    spell: 2
+    cheer: 3
+    flourish: 3
+  - model: 17637068828518011
+    guard: 7
+    spell: 4
+    cheer: 1
+    flourish: 3
+  - model: 17835778279435815
+    guard: 0
+    spell: 5
+    cheer: 5
+    flourish: 3
+  - model: 1751002729109912
+    guard: 6
+    spell: 0
+    cheer: 4
+    flourish: 4
+  - model: 1779937429738181
+    guard: 0
+    spell: 2
+    cheer: 3
+    flourish: 4
+  - model: 17762248737923269
+    guard: 7
+    spell: 4
+    cheer: 0
+    flourish: 4
+  - model: 17624366451238622
+    guard: 4
+    spell: 1
+    cheer: 1
+    flourish: 4
+  - model: 17685333957107020
+    guard: 2
+    spell: 6
+    cheer: 5
+    flourish: 4
+  - model: 17685333206385450
+    guard: 5
+    spell: 7
+    cheer: 2
+    flourish: 4
+  - model: 17811479418977420
+    guard: 3
+    spell: 3
+    cheer: 6
+    flourish: 4
+  - model: 17967113852138999
+    guard: 1
+    spell: 5
+    cheer: 7
+    flourish: 4
+  - model: 17527293298414185
+    guard: 5
+    spell: 3
+    cheer: 5
+    flourish: 5
+  - model: 17848749784989680
+    guard: 1
+    spell: 7
+    cheer: 1
+    flourish: 5
+  - model: 1756465879956113
+    guard: 0
+    spell: 5
+    cheer: 2
+    flourish: 5
+  - model: 17763921193133139
+    guard: 4
+    spell: 6
+    cheer: 6
+    flourish: 5
+  - model: 17890953510049756
+    guard: 6
+    spell: 2
+    cheer: 4
+    flourish: 5
+  - model: 17685336544321734
+    guard: 2
+    spell: 1
+    cheer: 3
+    flourish: 5
+  - model: 17763918925615948
+    guard: 3
+    spell: 0
+    cheer: 7
+    flourish: 5
+  - model: 1782207423347833
+    guard: 7
+    spell: 4
+    cheer: 0
+    flourish: 5
+  - model: 17685332276551693
+    guard: 4
+    spell: 3
+    cheer: 6
+    flourish: 6
+  - model: 17624361760591161
+    guard: 5
+    spell: 0
+    cheer: 1
+    flourish: 6
+  - model: 17637068963535105
+    guard: 6
+    spell: 4
+    cheer: 4
+    flourish: 6
+  - model: 17841703915988810
+    guard: 1
+    spell: 2
+    cheer: 3
+    flourish: 6
