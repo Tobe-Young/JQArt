@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a8c306b074e6e34fab8073add33e62e, type: 3}
+  m_Name: qinglan
+  m_EditorClassIdentifier:
+  driver: 1
+  controller: {fileID: 9100000, guid: 9d1d5c405291410c8871d71501e1c714, type: 2}
+  avatar: {fileID: 0}
+  actions:
+  - action: Idle
+    clip: {fileID: 7400000, guid: c084e72b41c61e547a96b7efd79646c9, type: 2}
+    state: Idle
+    duration: 2
+    impactTime: 0
+    loop: 1
+    terminal: 0
+  - action: Attack
+    clip: {fileID: 7400000, guid: 0353cafe030da4b4099cecd6d84b0725, type: 2}
+    state: Attack
+    duration: 1.1666666
+    impactTime: 0.62
+    loop: 0
+    terminal: 0
+  - action: Run
+    clip: {fileID: 7400000, guid: 0d1dc0a72ca9b864ab73e42b7ec0bf96, type: 2}
+    state: Run
+    duration: 1.8333334
+    impactTime: 0
+    loop: 1
+    terminal: 0
+  - action: Skill
+    clip: {fileID: 7400000, guid: 5aad24b380608ad40b7fb1403dbda74e, type: 2}
+    state: Skill
+    duration: 1.6666666
+    impactTime: 0.62
+    loop: 0
+    terminal: 0
+  - action: Defend
+    clip: {fileID: 7400000, guid: 55aa838e1528654458f306d5b7227add, type: 2}
+    state: Defend
+    duration: 1.3333334
+    impactTime: 0
+    loop: 0
+    terminal: 0
+  - action: Hit
+    clip: {fileID: 7400000, guid: a2d239448db2eaf41902b03ed91d43fb, type: 2}
+    state: Hit
+    duration: 0.8666667
+    impactTime: 0
+    loop: 0
+    terminal: 0
+  - action: Defeat
+    clip: {fileID: 7400000, guid: fd4b8d4f6b1f03d479b30675c89e6151, type: 2}
+    state: Defeat
+    duration: 1.3333334
+    impactTime: 0
+    loop: 0
+    terminal: 1
+  - action: StandUp
+    clip: {fileID: 7400000, guid: 28c64044c09285c479dfc4b93d82a7cd, type: 2}
+    state: StandUp
+    duration: 1.1666666
+    impactTime: 0
+    loop: 0
+    terminal: 0
+  - action: HeavyHit
+    clip: {fileID: 0}
+    state: HeavyHit
+    duration: 2.5
+    impactTime: 0
+    loop: 0
+    terminal: 0
