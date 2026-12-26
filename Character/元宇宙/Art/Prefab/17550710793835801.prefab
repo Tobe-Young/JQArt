@@ -25,13 +25,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 49058955}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 2.8, z: 1.8}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7820524220581848288}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!198 &49058957
 ParticleSystem:
@@ -251,6 +251,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -280,6 +281,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -601,6 +603,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 1
@@ -1339,6 +1342,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 3
       minGradient:
@@ -1368,6 +1372,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -3588,6 +3593,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -3617,6 +3623,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -3994,6 +4001,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -4036,6 +4044,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -4065,6 +4074,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -4152,6 +4162,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -4181,6 +4192,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -4219,6 +4231,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -4248,6 +4261,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -4501,6 +4515,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -4530,6 +4545,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -4805,13 +4821,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 0
   m_Pivot: {x: 0, y: 0, z: 0}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 0
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
   m_VertexStreams: 00010304
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 0}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -4844,6 +4862,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 173576895625143208}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.029789118, w: 0.99955624}
   m_LocalPosition: {x: -0.6624372, y: 6.330424e-10, z: 1.6138478e-16}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -4851,7 +4870,6 @@ Transform:
   m_Children:
   - {fileID: 4566066515237886208}
   m_Father: {fileID: 967010749796293555}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -0.7058699, y: 0.6698714, z: 29.81746}
 --- !u!1 &503377186170731032
 GameObject:
@@ -4876,6 +4894,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 503377186170731032}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.6887285, y: 0.6183365, z: 0.35911584, w: -0.11978655}
   m_LocalPosition: {x: 0.11388155, y: -0.105505235, z: 0.7270793}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -4883,7 +4902,6 @@ Transform:
   m_Children:
   - {fileID: 8239452242185189442}
   m_Father: {fileID: 6399212782547607262}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: -55.28523, y: 111.10901, z: 169.54062}
 --- !u!1 &994253028933908444
 GameObject:
@@ -4908,6 +4926,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 994253028933908444}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.011333517, w: 0.9999358}
   m_LocalPosition: {x: -0.7027694, y: -0.000014972584, z: 6.0885264e-12}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -4917,7 +4936,6 @@ Transform:
   - {fileID: 4121452835362916657}
   - {fileID: 5522954232233081301}
   m_Father: {fileID: 4566066515237886208}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0.8410681, y: -1.2436517, z: -1.1730157}
 --- !u!1 &1610514489027569769
 GameObject:
@@ -4942,6 +4960,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1610514489027569769}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.005700401, w: 0.9999838}
   m_LocalPosition: {x: -0.72178376, y: 3.062098e-11, z: 1.9627507e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -4949,7 +4968,6 @@ Transform:
   m_Children:
   - {fileID: 505210665557039415}
   m_Father: {fileID: 8888074434044669206}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: -0.42217708, y: 2.8194013, z: 18.459269}
 --- !u!1 &1616756075223248240
 GameObject:
@@ -4974,6 +4992,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1616756075223248240}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -4981,7 +5000,6 @@ Transform:
   m_Children:
   - {fileID: 8888074434044669206}
   m_Father: {fileID: 9172904841840307211}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1865035715676338627
 GameObject:
@@ -5006,6 +5024,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1865035715676338627}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.06700054, y: -0.4340473, z: -0.03689286, w: 0.8976373}
   m_LocalPosition: {x: -1.5280099, y: 0, z: -5.968559e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5013,7 +5032,6 @@ Transform:
   m_Children:
   - {fileID: 2126914315037525844}
   m_Father: {fileID: 4408050567361888666}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 12.962977, y: -55.76276, z: -6.223681}
 --- !u!1 &1956360253439576338
 GameObject:
@@ -5038,6 +5056,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1956360253439576338}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.949383, y: -0.2297912, z: 0.18274194, w: 0.11168369}
   m_LocalPosition: {x: 0.6853856, y: 0.18423654, z: -0.6554898}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5045,7 +5064,6 @@ Transform:
   m_Children:
   - {fileID: 9204665289629773102}
   m_Father: {fileID: 8888074434044669206}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 14.717426, y: 178.37965, z: -142.31995}
 --- !u!1 &2096057163679725017
 GameObject:
@@ -5070,6 +5088,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2096057163679725017}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.6183365, y: 0.6887285, z: -0.11978656, w: -0.35911584}
   m_LocalPosition: {x: 0.11388155, y: -0.105505235, z: -0.7270793}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5077,7 +5096,6 @@ Transform:
   m_Children:
   - {fileID: 1356099939792876192}
   m_Father: {fileID: 6399212782547607262}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 58.0603, y: -178.92345, z: -91.5202}
 --- !u!1 &2157676066391746069
 GameObject:
@@ -5103,13 +5121,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2157676066391746069}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &4080118818707322907
 SkinnedMeshRenderer:
@@ -5219,6 +5237,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2346503787797952696}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.1894442, y: 0.010523456, z: -0.52531016, w: 0.82948744}
   m_LocalPosition: {x: 1.6218537, y: -1.4210854e-15, z: 1.7053025e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5226,7 +5245,6 @@ Transform:
   m_Children:
   - {fileID: 2810743360030077908}
   m_Father: {fileID: 2528581005700789971}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -14.267197, y: 13.176372, z: -62.029495}
 --- !u!1 &2511221129801321464
 GameObject:
@@ -5251,6 +5269,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2511221129801321464}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.032080278, y: -0.08999178, z: -0.71682227, w: 0.69067955}
   m_LocalPosition: {x: -1.8463315, y: 0, z: -1.1652901e-14}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5258,7 +5277,6 @@ Transform:
   m_Children:
   - {fileID: 4405900300534743026}
   m_Father: {fileID: 8574460863708127295}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -0.300887, y: -10.379323, z: -70.98918}
 --- !u!1 &2588305591744590053
 GameObject:
@@ -5285,6 +5303,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2588305591744590053}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -5293,7 +5312,6 @@ Transform:
   - {fileID: 49058958}
   - {fileID: 1611371566377848732}
   m_Father: {fileID: 7059583797561387067}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!198 &151718557335571271
 ParticleSystem:
@@ -5513,6 +5531,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -5542,6 +5561,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -5863,6 +5883,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 0
@@ -6592,6 +6613,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -6621,6 +6643,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -8841,6 +8864,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -8870,6 +8894,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -9247,6 +9272,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -9289,6 +9315,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -9318,6 +9345,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -9405,6 +9433,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -9434,6 +9463,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -9472,6 +9502,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -9501,6 +9532,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -9754,6 +9786,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -9783,6 +9816,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -10058,13 +10092,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 0
   m_Pivot: {x: 0, y: 0, z: 0}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 0
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
   m_VertexStreams: 00010304
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 0}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -10097,6 +10133,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3055600550675759191}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.9271894, w: 0.37459284}
   m_LocalPosition: {x: -1.6893648, y: -8.5265126e-16, z: -1.7053025e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10104,7 +10141,6 @@ Transform:
   m_Children:
   - {fileID: 8574460863708127295}
   m_Father: {fileID: 5782763207332319563}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 134.06473}
 --- !u!1 &3108597147018627358
 GameObject:
@@ -10129,13 +10165,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3108597147018627358}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.49448505, y: 0.30758616, z: -0.95822096}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1465995324364636449}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3300860582397015076
 GameObject:
@@ -10160,6 +10196,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3300860582397015076}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.43834606, y: -0.09688872, z: -0.17503545, w: 0.8762579}
   m_LocalPosition: {x: -0.24032839, y: 0, z: 2.842171e-16}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10167,7 +10204,6 @@ Transform:
   m_Children:
   - {fileID: 9133397584035932328}
   m_Father: {fileID: 6332646575739833193}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -52.068024, y: 22.280783, z: -72.05348}
 --- !u!1 &3565344287062300457
 GameObject:
@@ -10192,13 +10228,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3565344287062300457}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0.9009597, y: -0.54985315, z: 0.08951546}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8983250114231583070}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &3648116494121828438
 GameObject:
@@ -10223,6 +10259,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3648116494121828438}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.051314484, y: -0.104920976, z: -0.7132665, w: 0.69109285}
   m_LocalPosition: {x: 1.8463315, y: 5.1159075e-15, z: 1.563194e-14}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10230,7 +10267,6 @@ Transform:
   m_Children:
   - {fileID: 8523083875859127884}
   m_Father: {fileID: 6146604362858702099}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -2.9036434, y: -8.373743, z: -71.51186}
 --- !u!1 &3678377742174312751
 GameObject:
@@ -10256,13 +10292,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3678377742174312751}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &8186308906183077376
 SkinnedMeshRenderer:
@@ -10373,13 +10409,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3847884879384368864}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.9009597, y: 0.54985315, z: -0.08951546}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2810743360030077908}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4032283214413349537
 GameObject:
@@ -10405,13 +10441,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4032283214413349537}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &3450621748874316378
 SkinnedMeshRenderer:
@@ -10521,6 +10557,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4277420706997376268}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.09647776, w: 0.99533516}
   m_LocalPosition: {x: -0.2749877, y: 0.0004517422, z: -3.3592548e-10}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10528,7 +10565,6 @@ Transform:
   m_Children:
   - {fileID: 3873750372315910317}
   m_Father: {fileID: 1156636712303753283}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 4.2480097}
 --- !u!1 &4347256000221535265
 GameObject:
@@ -10553,6 +10589,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4347256000221535265}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.18668553, y: 0.017155688, z: -0.52791524, w: 0.82834756}
   m_LocalPosition: {x: -1.6218537, y: 2.842171e-16, z: 5.684342e-16}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10560,7 +10597,6 @@ Transform:
   m_Children:
   - {fileID: 8983250114231583070}
   m_Father: {fileID: 9204665289629773102}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -13.994318, y: 14.275391, z: -61.722454}
 --- !u!1 &4788032189619198115
 GameObject:
@@ -10585,6 +10621,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4788032189619198115}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.42128357, y: -0.06969719, z: -0.19826914, w: 0.8822425}
   m_LocalPosition: {x: 0.24032839, y: -1.1368684e-15, z: -5.684342e-16}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10592,7 +10629,6 @@ Transform:
   m_Children:
   - {fileID: 2869903477906882761}
   m_Father: {fileID: 3056741331592603960}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -34.30284, y: -5.4194174, z: -76.1966}
 --- !u!1 &4841022222682800573
 GameObject:
@@ -10617,6 +10653,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4841022222682800573}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.026226154, w: 0.999656}
   m_LocalPosition: {x: -0.26101026, y: -1.5836008e-11, z: 1.0893543e-10}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -10624,7 +10661,6 @@ Transform:
   m_Children:
   - {fileID: 1156636712303753283}
   m_Father: {fileID: 8741780294069129222}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -2.3545021e-17, y: 2.3894795e-18, z: -5.7948537}
 --- !u!1 &4910273131518331070
 GameObject:
@@ -10651,13 +10687,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4910273131518331070}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: -2.651, y: 7.24, z: 4.184}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1696863456623915048}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!198 &8707018360228799181
 ParticleSystem:
@@ -10877,6 +10913,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -10906,6 +10943,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -11227,6 +11265,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 1
@@ -12014,6 +12053,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 4
       minGradient:
@@ -12043,6 +12083,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -14272,6 +14313,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -14301,6 +14343,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -14678,6 +14721,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -14720,6 +14764,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -14749,6 +14794,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -14836,6 +14882,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -14865,6 +14912,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -14903,6 +14951,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -14932,6 +14981,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -15185,6 +15235,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -15214,6 +15265,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -15489,13 +15541,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 2
   m_Pivot: {x: 0, y: 0, z: -0.5}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 1
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 1
   m_VertexStreams: 000102030409
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 7629811779324647873, guid: 23c31cf9a81d29449a6dfad30103d3f8, type: 3}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -15528,6 +15582,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5011346803718861148}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.30886698, w: 0.95110524}
   m_LocalPosition: {x: -0.27736607, y: 0.19628383, z: 8.212227e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -15535,7 +15590,6 @@ Transform:
   m_Children:
   - {fileID: 8670351647990873693}
   m_Father: {fileID: 6399212782547607262}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 1.6555052e-17, y: -1.7426075e-17, z: -31.742182}
 --- !u!1 &5531750026356280101
 GameObject:
@@ -15562,13 +15616,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5531750026356280101}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
   m_LocalPosition: {x: 2.992, y: 7.27, z: 3.82}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1696863456623915048}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!198 &6606268468741219864
 ParticleSystem:
@@ -15788,6 +15842,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -15817,6 +15872,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -16138,6 +16194,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 1
@@ -16925,6 +16982,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 4
       minGradient:
@@ -16954,6 +17012,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -19183,6 +19242,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -19212,6 +19272,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -19589,6 +19650,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -19631,6 +19693,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -19660,6 +19723,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -19747,6 +19811,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -19776,6 +19841,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -19814,6 +19880,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -19843,6 +19910,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -20096,6 +20164,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -20125,6 +20194,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -20400,13 +20470,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 2
   m_Pivot: {x: 0, y: 0, z: -0.5}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 1
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 1
   m_VertexStreams: 000102030409
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 7629811779324647873, guid: 23c31cf9a81d29449a6dfad30103d3f8, type: 3}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -20440,13 +20512,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5622823294364494015}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &3355291123971207738
 SkinnedMeshRenderer:
@@ -20556,6 +20628,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5766751413511226040}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.3082993, w: 0.9512894}
   m_LocalPosition: {x: -1.3613027, y: 1.563194e-15, z: -5.6843415e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -20563,7 +20636,6 @@ Transform:
   m_Children:
   - {fileID: 6332646575739833193}
   m_Father: {fileID: 1356099939792876192}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -60.348057}
 --- !u!1 &6158270545443041695
 GameObject:
@@ -20588,6 +20660,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6158270545443041695}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -20600,7 +20673,6 @@ Transform:
   - {fileID: 4212982696594109898}
   - {fileID: 5931918671226298541}
   m_Father: {fileID: 7059583797561387067}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6217603899405174161
 GameObject:
@@ -20625,6 +20697,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6217603899405174161}
+  serializedVersion: 2
   m_LocalRotation: {x: -0.70570004, y: 0.044581562, z: 0.70570004, w: -0.044581562}
   m_LocalPosition: {x: -2.622227e-24, y: 3.8645527, z: -1.4066797}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -20634,7 +20707,6 @@ Transform:
   - {fileID: 5782763207332319563}
   - {fileID: 967010749796293555}
   m_Father: {fileID: 2134183664221809365}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -1.7465961, y: -86.96743, z: -136.23743}
 --- !u!1 &6371473420741341485
 GameObject:
@@ -20661,6 +20733,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6371473420741341485}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -20669,7 +20742,6 @@ Transform:
   - {fileID: 2887285975972128548}
   - {fileID: 7759302494513534174}
   m_Father: {fileID: 7059583797561387067}
-  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!198 &2717247790055187957
 ParticleSystem:
@@ -20889,6 +20961,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -20918,6 +20991,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -21239,6 +21313,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 0
@@ -21968,6 +22043,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -21997,6 +22073,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -24217,6 +24294,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -24246,6 +24324,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -24623,6 +24702,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -24665,6 +24745,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -24694,6 +24775,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -24781,6 +24863,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -24810,6 +24893,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -24848,6 +24932,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -24877,6 +24962,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -25130,6 +25216,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -25159,6 +25246,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -25434,13 +25522,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 0
   m_Pivot: {x: 0, y: 0, z: 0}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 0
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
   m_VertexStreams: 00010304
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 0}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -25473,6 +25563,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6450191021669027059}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -25480,7 +25571,6 @@ Transform:
   m_Children:
   - {fileID: 2134183664221809365}
   m_Father: {fileID: 7059583797561387067}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &6533862395047117594
 GameObject:
@@ -25505,6 +25595,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6533862395047117594}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.0000000097389385, y: -0.000000004021863, z: -0.3082993, w: 0.9512894}
   m_LocalPosition: {x: 1.3613027, y: -2.4158453e-15, z: 3.694822e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -25512,7 +25603,6 @@ Transform:
   m_Children:
   - {fileID: 3056741331592603960}
   m_Father: {fileID: 8239452242185189442}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0.00000141242, y: -0.0000031177406, z: -0.0000049379005}
 --- !u!1 &6588009280315737842
 GameObject:
@@ -25537,6 +25627,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6588009280315737842}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.14145231, y: -0.36562297, z: -0.06390323, w: 0.9177295}
   m_LocalPosition: {x: -1.498624, y: 2.2559732e-15, z: 1.1368684e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -25544,7 +25635,6 @@ Transform:
   m_Children:
   - {fileID: 4408050567361888666}
   m_Father: {fileID: 5522954232233081301}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 8.939401, y: -29.129055, z: 25.2115}
 --- !u!1 &6778365169786212690
 GameObject:
@@ -25569,6 +25659,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6778365169786212690}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.92689496, w: 0.37532097}
   m_LocalPosition: {x: 1.6893648, y: 1.4210854e-15, z: 1.4210854e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -25576,7 +25667,6 @@ Transform:
   m_Children:
   - {fileID: 6146604362858702099}
   m_Father: {fileID: 8955346989845837283}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 134.18105}
 --- !u!1 &6825502471886599059
 GameObject:
@@ -25603,13 +25693,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6825502471886599059}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0.7, z: 0.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7820524220581848288}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!198 &7043837130514107980
 ParticleSystem:
@@ -25829,6 +25919,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -25858,6 +25949,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     startSize:
@@ -26179,6 +26271,7 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     randomizeRotationDirection: 0
+    gravitySource: 0
     maxNumParticles: 1000
     customEmitterVelocity: {x: 0, y: 0, z: 0}
     size3D: 0
@@ -26908,6 +27001,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 4
       minGradient:
@@ -26937,6 +27031,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   UVModule:
@@ -29157,6 +29252,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -29186,6 +29282,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     range: {x: 0, y: 1}
@@ -29563,6 +29660,7 @@ ParticleSystem:
         m_RotationOrder: 4
     minVertexDistance: 0.2
     textureMode: 0
+    textureScale: {x: 1, y: 1}
     ribbonCount: 1
     shadowBias: 0.5
     worldSpace: 0
@@ -29605,6 +29703,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -29634,6 +29733,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     widthOverTrail:
@@ -29721,6 +29821,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -29750,6 +29851,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
   CustomDataModule:
@@ -29788,6 +29890,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -29817,6 +29920,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel0: Color
@@ -30070,6 +30174,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
       minGradient:
@@ -30099,6 +30204,7 @@ ParticleSystem:
         atime6: 0
         atime7: 0
         m_Mode: 0
+        m_ColorSpace: -1
         m_NumColorKeys: 2
         m_NumAlphaKeys: 2
     colorLabel1: Color
@@ -30374,13 +30480,15 @@ ParticleSystemRenderer:
   m_RenderAlignment: 0
   m_Pivot: {x: 0, y: 0, z: 0}
   m_Flip: {x: 0, y: 0, z: 0}
-  m_UseCustomVertexStreams: 0
   m_EnableGPUInstancing: 1
   m_ApplyActiveColorSpace: 1
   m_AllowRoll: 1
   m_FreeformStretching: 0
   m_RotateWithStretchDirection: 1
+  m_UseCustomVertexStreams: 0
   m_VertexStreams: 00010304
+  m_UseCustomTrailVertexStreams: 0
+  m_TrailVertexStreams: 00010304
   m_Mesh: {fileID: 0}
   m_Mesh1: {fileID: 0}
   m_Mesh2: {fileID: 0}
@@ -30413,6 +30521,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7104094422182710773}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0.029618982, w: 0.9995613}
   m_LocalPosition: {x: -0.7338365, y: 0.0000000012896225, z: 1.0923932e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30420,7 +30529,6 @@ Transform:
   m_Children:
   - {fileID: 6399212782547607262}
   m_Father: {fileID: 505210665557039415}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0.5528964, y: -0.36398515, z: 7.496019}
 --- !u!1 &7464176826077058965
 GameObject:
@@ -30446,13 +30554,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7464176826077058965}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &2074562618309940935
 SkinnedMeshRenderer:
@@ -30562,13 +30670,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7487645203710582212}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0.49448505, y: -0.30758616, z: 0.95822096}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2126914315037525844}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7521695365013085284
 GameObject:
@@ -30594,13 +30702,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7521695365013085284}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4924318940130257513}
-  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!137 &8970478696744860191
 SkinnedMeshRenderer:
@@ -30698,6 +30806,7 @@ GameObject:
   - component: {fileID: 7059583797561387067}
   - component: {fileID: 5932194083501137001}
   - component: {fileID: 1320824889727706868}
+  - component: {fileID: 6091118250359458780}
   m_Layer: 0
   m_Name: 17550710793835801
   m_TagString: Untagged
@@ -30712,6 +30821,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7688628227816796801}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.28, y: 0.28, z: 0.28}
@@ -30722,7 +30832,6 @@ Transform:
   - {fileID: 7820524220581848288}
   - {fileID: 1696863456623915048}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &5932194083501137001
 Animator:
@@ -30755,8 +30864,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 6
   animator: {fileID: 5932194083501137001}
   spine: {fileID: 967010749796293555}
@@ -30774,6 +30883,43 @@ MonoBehaviour:
   reach: 24
   sweep: 26
   tailArc: 9
+--- !u!114 &6091118250359458780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7688628227816796801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17550710793835801
+  strikeCapture: {fileID: 4900000, guid: aba9f13d864342e494ff48ffabf51ea9, type: 3}
+  reactionCapture: {fileID: 4900000, guid: 1bb34eb169ff4ef2bcc07df3546d7468, type: 3}
+  authoredCombo:
+    model: 17550710793835801
+    first: 1
+    second: 2
+    third: 2
+    southpaw: 0
+    referenceCharacter: Incineroar
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/incineroar
+    referenceMoves: 横掌、提膝、挑肘
+  authoredGesture:
+    model: 17550710793835801
+    guard: 4
+    spell: 1
+    cheer: 4
+    flourish: 1
+  personalityScale: 1.06
+  preserveNativeAttack: 0
+  preserveNativeSkill: 0
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!1 &7699778354589437798
 GameObject:
   m_ObjectHideFlags: 0
@@ -30797,6 +30943,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7699778354589437798}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.10853285, y: -0.34962985, z: -0.078030854, w: 0.927303}
   m_LocalPosition: {x: 1.498624, y: 1.8429703e-15, z: 1.7053025e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30804,7 +30951,6 @@ Transform:
   m_Children:
   - {fileID: 1954278241818652275}
   m_Father: {fileID: 4121452835362916657}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 3.0041544, y: -56.850567, z: -52.00353}
 --- !u!1 &7997035968371347822
 GameObject:
@@ -30829,6 +30975,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7997035968371347822}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.15295693, w: 0.98823285}
   m_LocalPosition: {x: -0.27315778, y: -5.354849e-10, z: 5.9527265e-11}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30836,7 +30983,6 @@ Transform:
   m_Children:
   - {fileID: 119047402210171333}
   m_Father: {fileID: 8670351647990873693}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 10.479161}
 --- !u!1 &8351961940816831489
 GameObject:
@@ -30861,13 +31007,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8351961940816831489}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -1.3378294, y: 5.684342e-16, z: 1.8921346e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 119047402210171333}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &8499977835911366074
 GameObject:
@@ -30892,6 +31038,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8499977835911366074}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.22710767, y: 0.94522494, z: 0.11265341, w: -0.20562375}
   m_LocalPosition: {x: 0.6853856, y: 0.18423654, z: 0.6554898}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30899,7 +31046,6 @@ Transform:
   m_Children:
   - {fileID: 2528581005700789971}
   m_Father: {fileID: 8888074434044669206}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -16.331266, y: -169.83672, z: 38.9207}
 --- !u!1 &8849273962465360973
 GameObject:
@@ -30924,6 +31070,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8849273962465360973}
+  serializedVersion: 2
   m_LocalRotation: {x: 0.06726036, y: -0.43395662, z: -0.03702604, w: 0.89765626}
   m_LocalPosition: {x: 1.5280099, y: 1.4210854e-15, z: 7.1054274e-15}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -30931,5 +31078,4 @@ Transform:
   m_Children:
   - {fileID: 1465995324364636449}
   m_Father: {fileID: 1954278241818652275}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: -0.24058123, y: -17.899117, z: -6.9695697}

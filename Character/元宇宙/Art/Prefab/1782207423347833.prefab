@@ -30522,7 +30522,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: dd56af8023c12dc429032beac199b14a, type: 3}
       propertyPath: m_Name
-      value: "\u81F3\u5C0A\u4E5D\u97F5"
+      value: 1782207423347833
       objectReference: {fileID: 0}
     - target: {fileID: 1591474164646148450, guid: dd56af8023c12dc429032beac199b14a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -31238,10 +31238,55 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: dd56af8023c12dc429032beac199b14a, type: 3}
       insertIndex: 0
       addedObject: {fileID: 6122954090724961194}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: dd56af8023c12dc429032beac199b14a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5833542666219105803}
   m_SourcePrefab: {fileID: 100100000, guid: dd56af8023c12dc429032beac199b14a, type: 3}
 --- !u!4 &3474973552308061374 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: dd56af8023c12dc429032beac199b14a, type: 3}
   m_PrefabInstance: {fileID: 4013603875218940757}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4283563866971135492 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: dd56af8023c12dc429032beac199b14a, type: 3}
+  m_PrefabInstance: {fileID: 4013603875218940757}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5833542666219105803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4283563866971135492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 1782207423347833
+  strikeCapture: {fileID: 4900000, guid: 4e01560638dd4fb4ac567805c1736dc2, type: 3}
+  reactionCapture: {fileID: 4900000, guid: c204b265a514443a906abe2fa2d90b72, type: 3}
+  authoredCombo:
+    model: 1782207423347833
+    first: 1
+    second: 1
+    third: 2
+    southpaw: 1
+    referenceCharacter: Pac-Man
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/pac_man
+    referenceMoves: 左右勾击、倒钩上踢
+  authoredGesture:
+    model: 1782207423347833
+    guard: 7
+    spell: 4
+    cheer: 0
+    flourish: 5
+  personalityScale: 1.01
+  preserveNativeAttack: 0
+  preserveNativeSkill: 0
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0

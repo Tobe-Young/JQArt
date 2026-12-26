@@ -29442,7 +29442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}
       propertyPath: m_Name
-      value: "\u98CE\u4F2F\u63A2\u9669\u738B"
+      value: 17824645616041496
       objectReference: {fileID: 0}
     - target: {fileID: 938089479243993308, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -29678,6 +29678,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3688858569665494916}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3879924025189961172}
   m_SourcePrefab: {fileID: 100100000, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}
 --- !u!4 &599899665976565931 stripped
 Transform:
@@ -29739,8 +29742,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 4
   animator: {fileID: 2124659137779915573}
   spine: {fileID: 599899665976565931}
@@ -29765,6 +29768,43 @@ MonoBehaviour:
   reach: 26
   sweep: 25
   tailArc: 8
+--- !u!114 &3879924025189961172
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4672399137237720053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17824645616041496
+  strikeCapture: {fileID: 4900000, guid: 00f1f0b29f0643d98da90b4e64c29ff9, type: 3}
+  reactionCapture: {fileID: 4900000, guid: 7993cf76d85e469a886f065e13e6967c, type: 3}
+  authoredCombo:
+    model: 17824645616041496
+    first: 0
+    second: 0
+    third: 3
+    southpaw: 0
+    referenceCharacter: Terry
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/terry
+    referenceMoves: 刺拳、短直拳、高侧踢
+  authoredGesture:
+    model: 17824645616041496
+    guard: 4
+    spell: 2
+    cheer: 4
+    flourish: 3
+  personalityScale: 1
+  preserveNativeAttack: 0
+  preserveNativeSkill: 1
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!4 &4723515915577067563 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 980543514239069839, guid: 375d9fa0ba12ea24080128b351dfdbe1, type: 3}

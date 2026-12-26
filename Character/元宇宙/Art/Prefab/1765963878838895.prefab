@@ -67,6 +67,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6e26ca6d27c07634299548a8a4682fe5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6750396910111807711}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6e26ca6d27c07634299548a8a4682fe5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5029009944458541652}
   m_SourcePrefab: {fileID: 100100000, guid: 6e26ca6d27c07634299548a8a4682fe5, type: 3}
 --- !u!4 &1813998886447632935 stripped
 Transform:
@@ -93,8 +96,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 3
   animator: {fileID: 7953597212765263314}
   spine: {fileID: 8885550583883853388}
@@ -112,6 +115,43 @@ MonoBehaviour:
   reach: 17
   sweep: -12
   tailArc: 0
+--- !u!114 &5029009944458541652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3732119590560634130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 1765963878838895
+  strikeCapture: {fileID: 4900000, guid: 1a5830c9464c4553ad8652d9c38dd41a, type: 3}
+  reactionCapture: {fileID: 4900000, guid: caf9ef790c0c49fb94f862926cbfb4d1, type: 3}
+  authoredCombo:
+    model: 1765963878838895
+    first: 0
+    second: 0
+    third: 3
+    southpaw: 1
+    referenceCharacter: Kazuya
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/kazuya
+    referenceMoves: 闪光烈拳，前两拳快、末拳延迟
+  authoredGesture:
+    model: 1765963878838895
+    guard: 5
+    spell: 4
+    cheer: 5
+    flourish: 4
+  personalityScale: 1.05
+  preserveNativeAttack: 0
+  preserveNativeSkill: 0
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!4 &4143464695645078807 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8751967285836141228, guid: 6e26ca6d27c07634299548a8a4682fe5, type: 3}

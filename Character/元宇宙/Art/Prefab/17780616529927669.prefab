@@ -30053,6 +30053,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3eac0baad0e829a4eb740b828341d90f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4043248056067408790}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3eac0baad0e829a4eb740b828341d90f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 621960198362844637}
   m_SourcePrefab: {fileID: 100100000, guid: 3eac0baad0e829a4eb740b828341d90f, type: 3}
 --- !u!1 &172324868207274188 stripped
 GameObject:
@@ -30082,8 +30085,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 6
   animator: {fileID: 6903953314165581836}
   spine: {fileID: 5395540356894299026}
@@ -30108,6 +30111,43 @@ MonoBehaviour:
   reach: 24
   sweep: 26
   tailArc: 9
+--- !u!114 &621960198362844637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 172324868207274188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17780616529927669
+  strikeCapture: {fileID: 4900000, guid: c7cc8e7b670e4cf78dfa1013b8397244, type: 3}
+  reactionCapture: {fileID: 4900000, guid: 3ccb40a529834a37806a54acc89a6cc4, type: 3}
+  authoredCombo:
+    model: 17780616529927669
+    first: 1
+    second: 1
+    third: 0
+    southpaw: 1
+    referenceCharacter: Wolf
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/wolf
+    referenceMoves: 左爪内切、右爪内切、右爪反扫
+  authoredGesture:
+    model: 17780616529927669
+    guard: 0
+    spell: 1
+    cheer: 0
+    flourish: 2
+  personalityScale: 1.01
+  preserveNativeAttack: 0
+  preserveNativeSkill: 0
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!4 &233842473299917586 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 980543514239069839, guid: 3eac0baad0e829a4eb740b828341d90f, type: 3}

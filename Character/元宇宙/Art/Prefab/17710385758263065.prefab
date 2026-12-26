@@ -50,7 +50,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: a12fe75a68ec99443afb862e2520b7ce, type: 3}
       propertyPath: m_Name
-      value: "\u673A\u68B0\u4E5D\u97F5\u63A2\u9669\u738B"
+      value: 17710385758263065
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -62,6 +62,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a12fe75a68ec99443afb862e2520b7ce, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7748972768187404725}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a12fe75a68ec99443afb862e2520b7ce, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1974122310123045874}
   m_SourcePrefab: {fileID: 100100000, guid: a12fe75a68ec99443afb862e2520b7ce, type: 3}
 --- !u!4 &1269502518296330190 stripped
 Transform:
@@ -129,8 +132,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 1
   animator: {fileID: 8945369003310180590}
   spine: {fileID: 4190149840022742202}
@@ -148,3 +151,40 @@ MonoBehaviour:
   reach: 16
   sweep: -17
   tailArc: 0
+--- !u!114 &1974122310123045874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8260323853586849764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17710385758263065
+  strikeCapture: {fileID: 4900000, guid: 52985104b06e4eb9b9c0a94831bfa33a, type: 3}
+  reactionCapture: {fileID: 4900000, guid: f420021decf14d2b90cdd6027286d7d1, type: 3}
+  authoredCombo:
+    model: 17710385758263065
+    first: 0
+    second: 0
+    third: 3
+    southpaw: 1
+    referenceCharacter: Snake
+    referenceGame: Super Smash Bros. Ultimate
+    referenceGifUrl: https://ultimateframedata.com/snake
+    referenceMoves: 刺拳、直拳、转身后踢
+  authoredGesture:
+    model: 17710385758263065
+    guard: 2
+    spell: 0
+    cheer: 4
+    flourish: 3
+  personalityScale: 1
+  preserveNativeAttack: 0
+  preserveNativeSkill: 0
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0

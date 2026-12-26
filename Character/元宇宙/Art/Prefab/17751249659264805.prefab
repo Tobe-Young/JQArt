@@ -30410,6 +30410,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d4a76810392f9c046a55b3d4b38afd37, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1009626368960275133}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d4a76810392f9c046a55b3d4b38afd37, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2806062790640926729}
   m_SourcePrefab: {fileID: 100100000, guid: d4a76810392f9c046a55b3d4b38afd37, type: 3}
 --- !u!4 &593195474406045541 stripped
 Transform:
@@ -30441,8 +30444,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 5
   animator: {fileID: 5581582160609146087}
   spine: {fileID: 2906703466882876043}
@@ -30469,6 +30472,43 @@ MonoBehaviour:
   reach: 19
   sweep: -19
   tailArc: 6
+--- !u!114 &2806062790640926729
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1215478352082531367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17751249659264805
+  strikeCapture: {fileID: 4900000, guid: 84a8c58ab902472bb9151aa8a9873aa2, type: 3}
+  reactionCapture: {fileID: 4900000, guid: ac0ee02a72614185ba32aae1097851b9, type: 3}
+  authoredCombo:
+    model: 17751249659264805
+    first: 0
+    second: 0
+    third: 2
+    southpaw: 0
+    referenceCharacter: Fei Long
+    referenceGame: Street Fighter Alpha 3
+    referenceGifUrl: https://www.fightersgeneration.com/characters/feilong-a3.html
+    referenceMoves: 烈火拳三段突进
+  authoredGesture:
+    model: 17751249659264805
+    guard: 4
+    spell: 7
+    cheer: 4
+    flourish: 0
+  personalityScale: 1.02
+  preserveNativeAttack: 0
+  preserveNativeSkill: 1
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!4 &1595886305460548034 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8486210043985676108, guid: d4a76810392f9c046a55b3d4b38afd37, type: 3}

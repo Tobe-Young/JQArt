@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   fits:
   - modelAddress: 17817786557515169
+    raisedThighLimit: 54
+    minimumKneeAngle: 58
     hips: {x: 16, y: 17, z: 16, w: 11}
     torso: {x: 14, y: 16, z: 4, w: 13}
   - modelAddress: 17774621407605228
@@ -22,24 +24,65 @@ MonoBehaviour:
   - modelAddress: 17522160760263368
     hips: {x: 16, y: 16, z: 11, w: 11}
     torso: {x: 12, y: 13, z: 4, w: 13}
+    minimumKneeAngle: 51
   - modelAddress: 17725229805509945
-    hips: {x: 19, y: 19, z: 14, w: 11}
+    raisedThighLimit: 23
+    minimumKneeAngle: 96
+    hips: {x: 20, y: 24, z: 17, w: 14}
     torso: {x: 16, y: 16, z: 5, w: 13}
+    backHair:
+    - Tail0_M
+    - Tail1_M
+    - Tail2_M
+    handMargin: 7
   - modelAddress: 17876245759453581
     hips: {x: 19, y: 18, z: 13, w: 11}
     torso: {x: 15, y: 16, z: 4, w: 11}
+    backHair:
+    - Tail0_M
+    - Tail1_M
+    - Tail2_M
+    - Tail3_M
   - modelAddress: 17625117335625855
+    raisedThighLimit: 40
+    minimumKneeAngle: 72
     hips: {x: 19, y: 22, z: 13, w: 17}
     torso: {x: 15, y: 16, z: 4, w: 13}
+    frontDrape:
+    - Tail14_M
+    - Tail15_M
+    - Tail16_M
+    - Tail17_M
+    - Tail18_M
+    - Tail19_M
+    - Tail20_M
   - modelAddress: 17649189404158501
     hips: {x: 22, y: 27, z: 14, w: 21}
     torso: {x: 15, y: 16, z: 4, w: 12}
+    minimumKneeAngle: 51
   - modelAddress: 17883186487731456
-    hips: {x: 16, y: 15, z: 11, w: 11}
-    torso: {x: 12, y: 13, z: 4, w: 11}
+    hips: {x: 20, y: 22, z: 16, w: 13}
+    torso: {x: 15, y: 16, z: 5, w: 12}
+    handMargin: 5
   - modelAddress: 17625041854688890
+    raisedThighLimit: 40
+    minimumKneeAngle: 72
     hips: {x: 18, y: 19, z: 12, w: 13}
     torso: {x: 14, y: 15, z: 4, w: 13}
+    frontDrape:
+    - Tail14_M
+    - Tail15_M
+    - Tail16_M
+    - Tail17_M
+    - Tail18_M
+    - Tail19_M
+    backHair:
+    - Tail0_M
+    - Tail01_M
+    - Tail02_M
+    - Tail03_M
+    - Tail04_M
+    - Tail05_M
   - modelAddress: 17525540280678202
     hips: {x: 17, y: 18, z: 12, w: 13}
     torso: {x: 13, y: 15, z: 4, w: 11}
@@ -47,29 +90,49 @@ MonoBehaviour:
     hips: {x: 17, y: 18, z: 12, w: 13}
     torso: {x: 13, y: 15, z: 4, w: 11}
   - modelAddress: 1783577880008996
-    hips: {x: 16, y: 17, z: 14, w: 11}
-    torso: {x: 12, y: 13, z: 6, w: 11}
+    raisedThighLimit: 36
+    minimumKneeAngle: 69
+    hips: {x: 18, y: 21, z: 18, w: 12}
+    torso: {x: 13, y: 14, z: 6, w: 11}
+    handMargin: 6
   - modelAddress: 17921591107069281
     hips: {x: 19, y: 18, z: 12, w: 13}
     torso: {x: 14, y: 14, z: 5, w: 13}
   - modelAddress: 1751002729109912
-    hips: {x: 22, y: 25, z: 13, w: 19}
-    torso: {x: 13, y: 13, z: 4, w: 11}
+    hips: {x: 25, y: 34, z: 15, w: 30}
+    torso: {x: 14, y: 14, z: 5, w: 11}
+    handMargin: 10
   - modelAddress: 17848749784989680
     hips: {x: 20, y: 19, z: 13, w: 12}
     torso: {x: 16, y: 16, z: 6, w: 13}
   - modelAddress: 17866798295519574
     hips: {x: 19, y: 18, z: 13, w: 11}
     torso: {x: 15, y: 16, z: 4, w: 11}
+    backHair:
+    - Tail0_M
+    - Tail1_M
+    - Tail2_M
+    - Tail3_M
   - modelAddress: 1756465879956113
-    hips: {x: 17, y: 19, z: 11, w: 18}
+    raisedThighLimit: 40
+    minimumKneeAngle: 68
+    hips: {x: 17, y: 19, z: 15, w: 18}
     torso: {x: 15, y: 13, z: 4, w: 11}
+    handMargin: 5
+    frontDrape:
+    - joint139_M
+    - joint140_M
+    - joint141_M
+    drapeRenderer: QianBai
+    drapeMesh: {fileID: 4300000, guid: 975da26cdf592a74491b104d5b08e2ce, type: 2}
   - modelAddress: 17774620579921925
     hips: {x: 16, y: 17, z: 11, w: 11}
     torso: {x: 12, y: 13, z: 4, w: 13}
+    minimumKneeAngle: 51
   - modelAddress: 17746080607599100
     hips: {x: 17, y: 15, z: 13, w: 12}
     torso: {x: 13, y: 15, z: 6, w: 11}
+    minimumKneeAngle: 51
   - modelAddress: 17685512162743586
     hips: {x: 18, y: 18, z: 13, w: 16}
     torso: {x: 15, y: 18, z: 4, w: 12}
@@ -79,6 +142,7 @@ MonoBehaviour:
   - modelAddress: 17710385758263065
     hips: {x: 18, y: 16, z: 15, w: 11}
     torso: {x: 15, y: 17, z: 4, w: 9}
+    minimumKneeAngle: 51
   - modelAddress: 1779937429738181
     hips: {x: 15, y: 15, z: 11, w: 11}
     torso: {x: 13, y: 13, z: 5, w: 9}
@@ -115,6 +179,7 @@ MonoBehaviour:
   - modelAddress: 17710393841718844
     hips: {x: 20, y: 16, z: 12, w: 13}
     torso: {x: 14, y: 15, z: 6, w: 11}
+    minimumKneeAngle: 51
   - modelAddress: 17685336544321734
     hips: {x: 15, y: 15, z: 11, w: 11}
     torso: {x: 13, y: 13, z: 4, w: 9}
@@ -157,9 +222,11 @@ MonoBehaviour:
   - modelAddress: 1782207423347833
     hips: {x: 23, y: 22, z: 13, w: 19}
     torso: {x: 16, y: 13, z: 4, w: 11}
+    minimumKneeAngle: 51
   - modelAddress: 17835778279435815
     hips: {x: 19, y: 19, z: 16, w: 11}
     torso: {x: 15, y: 14, z: 6, w: 13}
+    minimumKneeAngle: 51
   - modelAddress: 17841703915988810
     hips: {x: 15, y: 24, z: 11, w: 16}
     torso: {x: 16, y: 13, z: 4, w: 9}
@@ -169,3 +236,46 @@ MonoBehaviour:
   - modelAddress: 17967113852138999
     hips: {x: 20, y: 20, z: 14, w: 19}
     torso: {x: 15, y: 18, z: 4, w: 12}
+    minimumKneeAngle: 51
+  additionalFits:
+  - collectionId: 11839
+    choicesOnly: 1
+    hips: {x: 21, y: 26, z: 20, w: 16}
+    torso: {x: 17, y: 16, z: 5, w: 0}
+    handMargin: 9
+  - modelAddress: 17865136300675082
+    hips: {x: 27, y: 36, z: 30, w: 22}
+    torso: {x: 19, y: 20, z: 6, w: 0}
+    handMargin: 10
+  - modelAddress: 17921437168613183
+    hips: {x: 26, y: 30, z: 18, w: 16}
+    torso: {x: 21, y: 19, z: 6, w: 0}
+    handMargin: 10
+  - modelAddress: 17788409486986583
+    hips: {x: 31, y: 36, z: 31, w: 23}
+    torso: {x: 22, y: 26, z: 7, w: 0}
+    handMargin: 10
+  - modelAddress: 17648120774425122
+    hips: {x: 27, y: 32, z: 25, w: 23}
+    torso: {x: 23, y: 22, z: 6, w: 0}
+    handMargin: 10
+  - modelAddress: 17547093789166037
+    hips: {x: 28, y: 32, z: 23, w: 22}
+    torso: {x: 25, y: 25, z: 7, w: 0}
+    handMargin: 10
+  - modelAddress: 17649177959865202
+    hips: {x: 30, y: 39, z: 29, w: 22}
+    torso: {x: 21, y: 22, z: 7, w: 0}
+    handMargin: 10
+  - modelAddress: 17744085494964621
+    hips: {x: 30, y: 39, z: 29, w: 22}
+    torso: {x: 21, y: 22, z: 7, w: 0}
+    handMargin: 10
+  - modelAddress: 17744082424325176
+    hips: {x: 30, y: 39, z: 29, w: 22}
+    torso: {x: 21, y: 22, z: 7, w: 0}
+    handMargin: 10
+  - modelAddress: 17649177882871171
+    hips: {x: 30, y: 39, z: 29, w: 22}
+    torso: {x: 21, y: 22, z: 7, w: 0}
+    handMargin: 10

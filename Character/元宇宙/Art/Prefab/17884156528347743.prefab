@@ -34709,6 +34709,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7351568360976798709}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3476342430649923274}
   m_SourcePrefab: {fileID: 100100000, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
 --- !u!4 &123810974589785554 stripped
 Transform:
@@ -34755,8 +34758,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44c08964c2407dc40988c0e9f71c729a, type: 3}
-  m_Name:
-  m_EditorClassIdentifier:
+  m_Name: 
+  m_EditorClassIdentifier: 
   style: 7
   animator: {fileID: 5465297193256395570}
   spine: {fileID: 6843124511013656748}
@@ -34790,6 +34793,43 @@ MonoBehaviour:
   reach: 17
   sweep: -22
   tailArc: 4
+--- !u!114 &3476342430649923274
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617740798415152114}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b1331d54398437eb195a959f7e0de50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  authoredModel: 17884156528347743
+  strikeCapture: {fileID: 4900000, guid: c5e82d0b0cf54434a304dbb261da3f00, type: 3}
+  reactionCapture: {fileID: 4900000, guid: e33f15ded8194955a1f3f1c76899ba3c, type: 3}
+  authoredCombo:
+    model: 17884156528347743
+    first: 0
+    second: 3
+    third: 1
+    southpaw: 0
+    referenceCharacter: Ryu
+    referenceGame: Super Smash Bros. 4
+    referenceGifUrl: https://www.ssbwiki.com/Ryu_(SSB4)/Hitboxes
+    referenceMoves: 刺拳、击腹、勾拳
+  authoredGesture:
+    model: 17884156528347743
+    guard: 7
+    spell: 4
+    cheer: 7
+    flourish: 5
+  personalityScale: 1.06
+  preserveNativeAttack: 0
+  preserveNativeSkill: 1
+  preserveNativeDefend: 0
+  preserveNativeVictory: 0
+  celebration: 0
 --- !u!4 &1669041467692445740 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 980543514239069839, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
