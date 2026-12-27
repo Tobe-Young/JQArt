@@ -30144,9 +30144,25 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -8647264787715574730, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 4e1e60af641ba70419c1992f2f3f82a3, type: 2}
+    - target: {fileID: -8647264787715574730, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
       propertyPath: m_Name
       value: 17649189404158501
+      objectReference: {fileID: 0}
+    - target: {fileID: 2922172231359663952, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: e59f41d413818d94cb8d71fe66ac7855, type: 2}
+    - target: {fileID: 2922172231359663952, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Quality
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 4250303610513670106, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
       propertyPath: m_Enabled
@@ -30155,7 +30171,7 @@ PrefabInstance:
     - target: {fileID: 6795968828775435984, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 9359cde0e583c7a4db73e10109694b4a, type: 2}
+      objectReference: {fileID: 4300000, guid: daf4ff2c004e67a4897ab5f21c830281, type: 2}
     - target: {fileID: 6795968828775435984, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -30280,6 +30296,14 @@ PrefabInstance:
       propertyPath: m_Bones.Array.data[2]
       value: 
       objectReference: {fileID: 7270192467703420119}
+    - target: {fileID: 8454872188595667237, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 6f9a6ed080f809c40b53f5f721f0cbad, type: 2}
+    - target: {fileID: 8454872188595667237, guid: 5932d3674ea83f941beab8e8dd37b9d5, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -30371,6 +30395,11 @@ MonoBehaviour:
   millimeterScale: {x: 1, y: 1, z: 1}
   restRotation: []
   personality: 0
+  faceSurface: {fileID: 0}
+  blinkSurfaces: []
+  eyeSurfaces: []
+  suppressBlink: 0
+  expressionStrength: 1
   locomotion: {fileID: 9100000, guid: 223ed3fd6dfdd5a45852c205876f6924, type: 2}
   rest:
   - {x: -0.0005000176, y: -0.045000017, z: -0.046000075}
@@ -30412,6 +30441,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   authoredModel: 17649189404158501
+  strikeCapture: {fileID: 4900000, guid: a87e1816d2bc074b74594ab52d3042dd, type: 3}
+  idleMotion: {fileID: 0}
+  strikeMaterial: {fileID: 2100000, guid: f4e76794a31e4b1bb4bcf93127f8ca1a, type: 2}
   signature:
   - beat: 0
     center: {x: 0, y: 0.873, z: 0.01}
@@ -30424,6 +30456,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -14.52, y: 29.48, z: 0}
     fabric: {x: 0, y: 1, z: 0}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 0.321
     center: {x: 0.128, y: 0.831, z: -0.1406}
     turn: {x: 13, y: 3, z: 3}
@@ -30435,6 +30468,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -19, y: 33, z: 0}
     fabric: {x: 14, y: 3, z: -14}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 0.637
     center: {x: 0.205, y: 0.902, z: -0.1691}
     turn: {x: 7.05, y: 1.2, z: 5}
@@ -30446,6 +30480,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -17, y: 34.86, z: 0}
     fabric: {x: 5, y: 8.28, z: -5}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 1
     center: {x: 0.19, y: 0.909, z: -0.1539}
     turn: {x: 15, y: 9, z: 8}
@@ -30457,6 +30492,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -9, y: 42, z: -1}
     fabric: {x: -31, y: 14.1, z: 31}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 1.17
     center: {x: 0.19, y: 0.922, z: -0.1615}
     turn: {x: 16, y: 10.8, z: 10}
@@ -30468,6 +30504,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -5, y: 42, z: -0.89}
     fabric: {x: -38, y: 13.14, z: 38}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 1.505
     center: {x: 0.19, y: 0.854, z: -0.1615}
     turn: {x: 7.95, y: 6, z: 3}
@@ -30479,6 +30516,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -7, y: 28.14, z: 0}
     fabric: {x: -17, y: 6.78, z: 17}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 1.79
     center: {x: 0.058, y: 0.786, z: -0.0817}
     turn: {x: 7, y: 0, z: 0}
@@ -30490,6 +30528,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -17, y: 28, z: 0}
     fabric: {x: 6, y: 3, z: -6}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 2
     center: {x: 0.038, y: 0.822, z: 0.016}
     turn: {x: 12, y: 17, z: 4}
@@ -30501,6 +30540,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -22, y: 22, z: 0}
     fabric: {x: 0, y: 1, z: 0}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 2.321
     center: {x: -0.128, y: 0.831, z: 0.1406}
     turn: {x: -13, y: -3, z: -3}
@@ -30512,6 +30552,7 @@ MonoBehaviour:
     rightFoot: {x: 0.218, y: 0.16, z: -0.0554}
     pivot: {x: -33, y: 19, z: 0}
     fabric: {x: -14, y: 3, z: 14}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 2.637
     center: {x: -0.205, y: 0.902, z: 0.1691}
     turn: {x: -25.38, y: -4.32, z: -5}
@@ -30523,6 +30564,7 @@ MonoBehaviour:
     rightFoot: {x: 0.32, y: 0.552, z: 0.362}
     pivot: {x: -67.23, y: 17, z: 0}
     fabric: {x: -5, y: 8.28, z: 5}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 3
     center: {x: -0.19, y: 0.909, z: 0.1539}
     turn: {x: -54, y: -32.4, z: -8}
@@ -30534,6 +30576,7 @@ MonoBehaviour:
     rightFoot: {x: 0.12, y: 1.206, z: 1.176}
     pivot: {x: -81, y: 9, z: 1}
     fabric: {x: 31, y: 18.09, z: -31}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 3.17
     center: {x: -0.19, y: 0.922, z: 0.1615}
     turn: {x: -60, y: -38.88, z: -10}
@@ -30545,6 +30588,7 @@ MonoBehaviour:
     rightFoot: {x: -0.19, y: 1.142, z: 1.14}
     pivot: {x: -81, y: -15, z: 0.89}
     fabric: {x: 38, y: 17.13, z: -38}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 3.505
     center: {x: -0.19, y: 0.854, z: 0.1615}
     turn: {x: -28.62, y: -6, z: -3}
@@ -30556,6 +30600,7 @@ MonoBehaviour:
     rightFoot: {x: 0.198, y: 0.452, z: 0.404}
     pivot: {x: -54.27, y: 7, z: 0}
     fabric: {x: 17, y: 6.78, z: -17}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 3.79
     center: {x: -0.058, y: 0.786, z: 0.0817}
     turn: {x: -7, y: 0, z: 0}
@@ -30567,6 +30612,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0.012, z: -0.19}
     pivot: {x: -28, y: 17, z: 0}
     fabric: {x: -6, y: 3, z: 6}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 4
     center: {x: -0.038, y: 0.822, z: 0.016}
     turn: {x: -12, y: -17, z: -4}
@@ -30578,6 +30624,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -22, y: 22, z: 0}
     fabric: {x: 0, y: 1, z: 0}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 4.32
     center: {x: 0.0744, y: 0.8205, z: -0.05}
     turn: {x: 11.18, y: 17.16, z: 3.2604}
@@ -30589,6 +30636,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0.1021, z: -0.2456}
     pivot: {x: -13.3914, y: 29.0496, z: 0}
     fabric: {x: -11.0339, y: -6, z: -6}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 4.568
     center: {x: 0.093, y: 0.768, z: -0.091}
     turn: {x: 21.06, y: 26, z: 4.94}
@@ -30600,6 +30648,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0.1543, z: -0.274}
     pivot: {x: -5.7838, y: 36.1632, z: 0}
     fabric: {x: -16.718, y: -3, z: -10}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 5
     center: {x: -0.107, y: 0.802, z: 0.19}
     turn: {x: -32, y: -51, z: -9.69}
@@ -30611,6 +30660,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0.1517, z: -0.2726}
     pivot: {x: -46.64, y: 5, z: 0}
     fabric: {x: 32.793, y: 20, z: 11}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 5.204
     center: {x: -0.1006, y: 0.771, z: 0.201}
     turn: {x: -34.88, y: -57.12, z: -10.8528}
@@ -30622,6 +30672,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0.109, z: -0.2494}
     pivot: {x: -48.8576, y: 5, z: 0}
     fabric: {x: 36.7282, y: 24, z: 11.99}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 5.58
     center: {x: -0.046, y: 0.8205, z: 0.081}
     turn: {x: -15.36, y: -30.6, z: -5.814}
@@ -30633,6 +30684,7 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -33.8272, y: 9.9408, z: 0}
     fabric: {x: 19.6758, y: 10, z: 5.61}
+    orbit: {x: 0, y: 0, z: 0}
   - beat: 6
     center: {x: 0, y: 0.873, z: 0.01}
     turn: {x: 11.9, y: 17, z: 2.38}
@@ -30644,9 +30696,9 @@ MonoBehaviour:
     rightFoot: {x: 0.19, y: 0, z: -0.19}
     pivot: {x: -14.52, y: 29.48, z: 0}
     fabric: {x: 0, y: 1, z: 0}
+    orbit: {x: 0, y: 0, z: 0}
   openStrikeHands: 1
-  strikeCapture: {fileID: 4900000, guid: a87e1816d2bc074b74594ab52d3042dd, type: 3}
-  strikeMaterial: {fileID: 2100000, guid: f4e76794a31e4b1bb4bcf93127f8ca1a, type: 2}
+  sharedStrikes: {fileID: 0}
   reactionCapture: {fileID: 4900000, guid: 7dd32c0811c243c6a577376a5626f295, type: 3}
   authoredCombo:
     model: 17649189404158501
@@ -30657,13 +30709,17 @@ MonoBehaviour:
     referenceCharacter: Lucario
     referenceGame: Super Smash Bros. Ultimate
     referenceGifUrl: https://ultimateframedata.com/lucario
-    referenceMoves: 下扫拳、直击、上挑腿
+    referenceMoves: "\u4E0B\u626B\u62F3\u3001\u76F4\u51FB\u3001\u4E0A\u6311\u817F"
   authoredGesture:
     model: 17649189404158501
     guard: 4
     spell: 1
     cheer: 6
     flourish: 3
+  referenceCharacter: 
+  referenceGame: 
+  referenceMoves: 
+  referenceGifUrl: 
   personalityScale: 1.02
   preserveNativeAttack: 0
   preserveNativeSkill: 0

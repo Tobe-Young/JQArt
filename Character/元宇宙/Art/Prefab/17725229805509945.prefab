@@ -871,6 +871,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -9085819786032498933, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 4f9dae192475aeb4583ef00da7d05d96, type: 2}
+    - target: {fileID: -9085819786032498933, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -911,10 +919,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7854467869981961072, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: d7bd373a1959dbc4b9abb1e256cbd48b, type: 2}
+    - target: {fileID: -7854467869981961072, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: -7758538606691156039, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 8ed0f83a76e571f4881ae142b83d2abe, type: 2}
+    - target: {fileID: -7758538606691156039, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: -3209165118530586267, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: d352c8fa1dd148e44aa2047e87e1910a, type: 2}
+      objectReference: {fileID: 4300000, guid: e1a630254096bb7429c848ce3d19f555, type: 2}
     - target: {fileID: -3209165118530586267, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -1027,6 +1051,14 @@ PrefabInstance:
       propertyPath: m_Bones.Array.data[85]
       value: 
       objectReference: {fileID: 8385424511366000234}
+    - target: {fileID: -3025049404366060429, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: f2a3d782032525d4fadd9140ba871b8f, type: 2}
+    - target: {fileID: -3025049404366060429, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: -1671593346014114888, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
       propertyPath: m_Mesh
       value: 
@@ -1143,6 +1175,14 @@ PrefabInstance:
       propertyPath: m_Bones.Array.data[26]
       value: 
       objectReference: {fileID: 8385424511366000234}
+    - target: {fileID: 50808220584838138, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 2d85041bc23457e4b96558206dc9b213, type: 2}
+    - target: {fileID: 50808220584838138, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
       propertyPath: m_Name
       value: 17725229805509945
@@ -1275,6 +1315,14 @@ PrefabInstance:
       propertyPath: m_ApplyRootMotion
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6851088099491843298, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 4300000, guid: 26162e236c29a1446b08e171b810fd19, type: 2}
+    - target: {fileID: 6851088099491843298, guid: 222002d2ec0a95240ac76e6487efbcf8, type: 3}
+      propertyPath: m_Quality
+      value: 4
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -1375,6 +1423,11 @@ MonoBehaviour:
   - {x: -0, y: -0, z: -0, w: 1}
   - {x: -0, y: -0, z: -0, w: 1}
   personality: 1960975939
+  faceSurface: {fileID: 0}
+  blinkSurfaces: []
+  eyeSurfaces: []
+  suppressBlink: 0
+  expressionStrength: 1
   locomotion: {fileID: 9100000, guid: d9a12833787d35047aa6ba0ef4eda7e6, type: 2}
   rest:
   - {x: -0.0004383718, y: -0.038801506, z: -0.07843551}
@@ -1417,18 +1470,32 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   authoredModel: 17725229805509945
   strikeCapture: {fileID: 4900000, guid: cc0d2b80945f792aba3611715e0a801c, type: 3}
+  idleMotion: {fileID: 0}
+  strikeMaterial: {fileID: 0}
+  signature: []
+  openStrikeHands: 0
+  sharedStrikes: {fileID: 0}
+  reactionCapture: {fileID: 0}
   authoredCombo:
     model: 17725229805509945
     first: 4
     second: 2
     third: 1
     southpaw: 1
+    referenceCharacter: 
+    referenceGame: 
+    referenceGifUrl: 
+    referenceMoves: 
   authoredGesture:
     model: 17725229805509945
     guard: 5
     spell: 7
     cheer: 2
     flourish: 2
+  referenceCharacter: 
+  referenceGame: 
+  referenceMoves: 
+  referenceGifUrl: 
   personalityScale: 0.98
   preserveNativeAttack: 0
   preserveNativeSkill: 0

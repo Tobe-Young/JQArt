@@ -287,10 +287,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 4717666323727022111, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 3dc750a024891ec4daa09990c2333155, type: 2}
   m_Bones:
   - {fileID: 1446293121572960443}
   - {fileID: 8006329470209482049}
@@ -500,10 +500,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 3392018969705683642, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 9156cf41377d3924e8ae09b5ac74be29, type: 2}
   m_Bones:
   - {fileID: 1676894129090507580}
   - {fileID: 9169265969343589133}
@@ -1089,10 +1089,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 5722893296352997603, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 6675b1924f7d2ae4694002c83216bb87, type: 2}
   m_Bones:
   - {fileID: 3732372390960362061}
   - {fileID: 2343971520258857512}
@@ -3354,10 +3354,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -6369852986963706267, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 640cf9155e09d4d4f84a8fb3d741bc59, type: 2}
   m_Bones:
   - {fileID: 3732372390960362061}
   - {fileID: 3369146788921580897}
@@ -4067,10 +4067,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: -2366644270845968560, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 99e90aff737cc0c47b7db3a63ed07fb9, type: 2}
   m_Bones:
   - {fileID: 3369146788921580897}
   - {fileID: 3732372390960362061}
@@ -5451,10 +5451,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 3394260696009055241, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 5f15536247c41b14eb8ba5d5fe2d444b, type: 2}
   m_Bones:
   - {fileID: 949134524833970517}
   - {fileID: 3548873808874008706}
@@ -6014,10 +6014,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 166468961109921612, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 2a031baf2260a664795b9610e22b5daa, type: 2}
   m_Bones:
   - {fileID: 6080349861234592876}
   - {fileID: 95941438462190791}
@@ -7427,6 +7427,11 @@ MonoBehaviour:
   - {x: -0, y: -0, z: -0, w: 1}
   - {x: -0, y: -0, z: -0, w: 1}
   personality: 712718327
+  faceSurface: {fileID: 0}
+  blinkSurfaces: []
+  eyeSurfaces: []
+  suppressBlink: 0
+  expressionStrength: 1
   locomotion: {fileID: 9100000, guid: 4d04dde1db1525a46a4ff9a0a288be9c, type: 2}
   rest:
   - {x: -0.00045412424, y: -0.04297156, z: -0.048432037}
@@ -7468,6 +7473,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   authoredModel: 17525540280678202
+  strikeCapture: {fileID: 4900000, guid: d071d34426c761e17c8c9c6257d1506f, type: 3}
+  idleMotion: {fileID: 0}
+  strikeMaterial: {fileID: 0}
   signature:
   - beat: 0
     center: {x: -0.023, y: 0.942, z: 0}
@@ -7734,19 +7742,28 @@ MonoBehaviour:
     fabric: {x: -15.51, y: 1.18, z: 0}
     orbit: {x: 0, y: 1.82, z: -0.1333}
   openStrikeHands: 1
-  strikeCapture: {fileID: 4900000, guid: d071d34426c761e17c8c9c6257d1506f, type: 3}
+  sharedStrikes: {fileID: 0}
+  reactionCapture: {fileID: 0}
   authoredCombo:
     model: 17525540280678202
     first: 2
     second: 0
     third: 1
     southpaw: 1
+    referenceCharacter: 
+    referenceGame: 
+    referenceGifUrl: 
+    referenceMoves: 
   authoredGesture:
     model: 17525540280678202
     guard: 1
     spell: 5
     cheer: 2
     flourish: 1
+  referenceCharacter: 
+  referenceGame: 
+  referenceMoves: 
+  referenceGifUrl: 
   personalityScale: 1.03
   preserveNativeAttack: 0
   preserveNativeSkill: 0
@@ -8277,10 +8294,10 @@ SkinnedMeshRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   serializedVersion: 2
-  m_Quality: 0
+  m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 7782347498073759678, guid: 245672812bfa64f408f396fd4a4fb007, type: 3}
+  m_Mesh: {fileID: 4300000, guid: 62dac5911b7ea0143827d91bd60ab523, type: 2}
   m_Bones:
   - {fileID: 7141076054236192994}
   - {fileID: 8669576948305536828}
