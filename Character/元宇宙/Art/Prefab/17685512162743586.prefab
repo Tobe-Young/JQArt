@@ -31528,6 +31528,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7612468416499568863}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 772326272712791509}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5841666277066249088}
   m_SourcePrefab: {fileID: 100100000, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
 --- !u!4 &366169889462438020 stripped
 Transform:
@@ -31612,6 +31618,11 @@ Transform:
 --- !u!4 &1982978664284125322 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7939297117883545123, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+  m_PrefabInstance: {fileID: 8478862188758322857}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &2089758174975984286 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 7542042561943686199, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
   m_PrefabInstance: {fileID: 8478862188758322857}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &2104967495038201913 stripped
@@ -31867,6 +31878,11 @@ Transform:
 --- !u!4 &7769023095558640021 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2196601491986997052, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+  m_PrefabInstance: {fileID: 8478862188758322857}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7984996765854702784 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1980053849725457001, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
   m_PrefabInstance: {fileID: 8478862188758322857}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &8104984305046354719 stripped
@@ -32995,6 +33011,58 @@ MonoBehaviour:
     - {x: 0.0014971587, y: 0.023081103, z: 0.022570664}
     - {x: 0.0034659642, y: 0.009865506, z: 0.03898408}
     radius: 0.11813633
+--- !u!114 &772326272712791509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8749247149136638968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c1faf7894babf4291506dc13dad756, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  layers:
+  - renderer: {fileID: 6469449919980106940}
+    original: {fileID: 4300000, guid: eb5bbcda524929c41a12ec2e5325bf75, type: 2}
+    home: {fileID: 4300000, guid: 1ef9724a6d6b0314eb960d46358dcd46, type: 2}
+  - renderer: {fileID: 2089758174975984286}
+    original: {fileID: 4300000, guid: 624245c1d329c8d4aaeac6ef7ea66221, type: 2}
+    home: {fileID: 4300000, guid: ea6fe25aea5cc8b46bd16ea02b8c890d, type: 2}
+  - renderer: {fileID: 7984996765854702784}
+    original: {fileID: 4300000, guid: 3cd4f6960a9922e4c8a7b9095d38ac8a, type: 2}
+    home: {fileID: 4300000, guid: 97c04581182822848b32f6ea32ee1370, type: 2}
+  warmth: -0.4
+  emphasis: 1.04
+  gazeSide: -0.33
+--- !u!114 &5841666277066249088
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8749247149136638968}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7318dd24f8933c4eb237aee8b0949b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pelvis: {fileID: 778967704465632925}
+  leftHip: {fileID: 1982978664284125322}
+  rightHip: {fileID: 6343721097088529602}
+  leftKnee: {fileID: 1562357250964380025}
+  rightKnee: {fileID: 3982654410877527423}
+  leftFoot: {fileID: 5479918947218882047}
+  rightFoot: {fileID: 7534569515129660668}
+  front: {fileID: 3106254021080401073}
+  back: {fileID: 6351890827592409460}
+  train: {fileID: 0}
+  down: {x: 0.99939924, y: 0.034658387, z: -0.000000020159312}
+  forward: {x: -0.034658387, y: 0.99939924, z: 0.00000006828082}
+  frontRest: {x: 0.029233279, y: 0.069827914, z: 0}
+  backRest: {x: 0.044045918, y: -0.08546725, z: 0}
+  thighLength: 0.43340373
 --- !u!4 &8956532279953679352 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 711857480931159377, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}

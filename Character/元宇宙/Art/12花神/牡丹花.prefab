@@ -1892,6 +1892,7 @@ GameObject:
   - component: {fileID: 5957199998363991599}
   - component: {fileID: 4113998560939920842}
   - component: {fileID: 426890960563413017}
+  - component: {fileID: 4339258399618851554}
   m_Layer: 0
   m_Name: "\u7261\u4E39\u82B1"
   m_TagString: Untagged
@@ -2611,6 +2612,8 @@ MonoBehaviour:
   strikeMaterial: {fileID: 0}
   signature: []
   openStrikeHands: 0
+  fittedBattleStance: 0
+  battleRolls: []
   sharedStrikes: {fileID: 0}
   reactionCapture: {fileID: 0}
   authoredCombo:
@@ -2639,6 +2642,28 @@ MonoBehaviour:
   preserveNativeDefend: 0
   preserveNativeVictory: 0
   celebration: 0
+--- !u!114 &4339258399618851554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167061313537460998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c1faf7894babf4291506dc13dad756, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  layers:
+  - renderer: {fileID: 5140605824675099700}
+    original: {fileID: 4300000, guid: 25681392e61d7e1429e4a3522a8d6204, type: 2}
+    home: {fileID: 4300000, guid: 8c9a0e0669d4c9646ab14c8cea6c2a25, type: 2}
+  - renderer: {fileID: 5479408821608172008}
+    original: {fileID: 4300000, guid: d49ebb5b63965d444b88e7daee61c707, type: 2}
+    home: {fileID: 4300000, guid: d9a537cd66365cf4b942e100fc0cedfe, type: 2}
+  warmth: 0.37
+  emphasis: 0.76
+  gazeSide: 0
 --- !u!1 &3203517669909922339
 GameObject:
   m_ObjectHideFlags: 0

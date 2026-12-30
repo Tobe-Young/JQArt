@@ -31589,6 +31589,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5483897641610872197}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3165367281861253188}
   m_SourcePrefab: {fileID: 100100000, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
 --- !u!4 &195461392965264761 stripped
 Transform:
@@ -31758,6 +31761,11 @@ Transform:
 --- !u!4 &4873852687452959732 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 88524638753211714, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
+  m_PrefabInstance: {fileID: 4799121427061421750}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &4894809319317643402 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 104775378031416892, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
   m_PrefabInstance: {fileID: 4799121427061421750}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &4977426465358041437 stripped
@@ -32485,6 +32493,31 @@ MonoBehaviour:
     axis: {x: 0, y: 0, z: 0}
   leftBoot: {x: 0.5114555, y: -0.5114555, z: 0.48827592, w: -0.4882759}
   rightBoot: {x: 0.4882759, y: 0.48827592, z: 0.5114555, w: 0.5114555}
+--- !u!114 &3165367281861253188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5645418620880882663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78c1faf7894babf4291506dc13dad756, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  layers:
+  - renderer: {fileID: 7719994614521910665}
+    original: {fileID: 4300000, guid: 044af8b153aa69f4d8842adcbf409995, type: 2}
+    home: {fileID: 4300000, guid: 45a9da8f27987ba45a423e6da76d8eb3, type: 2}
+  - renderer: {fileID: 4894809319317643402}
+    original: {fileID: 4300000, guid: d725ae7c48242fe44bcacbcaa0b00b66, type: 2}
+    home: {fileID: 4300000, guid: 6f67199d1cbe89e45b4d78c0945afeac, type: 2}
+  - renderer: {fileID: 7321252598199975780}
+    original: {fileID: 4300000, guid: 17718a0266b888d419a33f112ce423ae, type: 2}
+    home: {fileID: 4300000, guid: 58bbd96f59daf474da029de8d7ef2e88, type: 2}
+  warmth: 0.78
+  emphasis: 1.12
+  gazeSide: -0.75
 --- !u!4 &5922101484712818024 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1204255978848568286, guid: e3fdcfee57153e443a0bb96af50afba4, type: 3}
