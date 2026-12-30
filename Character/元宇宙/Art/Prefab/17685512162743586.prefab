@@ -30910,7 +30910,7 @@ PrefabInstance:
     - target: {fileID: 1980053849725457001, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 3cd4f6960a9922e4c8a7b9095d38ac8a, type: 2}
+      objectReference: {fileID: 4300000, guid: 1fe99f342338508419c0fa8001fab9bf, type: 2}
     - target: {fileID: 1980053849725457001, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -31070,7 +31070,7 @@ PrefabInstance:
     - target: {fileID: 3198367519299189269, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: eb5bbcda524929c41a12ec2e5325bf75, type: 2}
+      objectReference: {fileID: 4300000, guid: 4c3137343a7dc33418c52d72498e82d2, type: 2}
     - target: {fileID: 3198367519299189269, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -31406,7 +31406,7 @@ PrefabInstance:
     - target: {fileID: 7542042561943686199, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 624245c1d329c8d4aaeac6ef7ea66221, type: 2}
+      objectReference: {fileID: 4300000, guid: 30293313b2b6bd44a853455773ae323e, type: 2}
     - target: {fileID: 7542042561943686199, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -31534,6 +31534,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 5841666277066249088}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 20342941492255525}
   m_SourcePrefab: {fileID: 100100000, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
 --- !u!4 &366169889462438020 stripped
 Transform:
@@ -31942,9 +31945,74 @@ MonoBehaviour:
     model: 
     data: {fileID: 0}
     joints: []
-    tipHeight: 0
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
     lengths: {x: 0, y: 0, z: 0}
     contacts: {x: 0, y: 0, z: 0}
+  reactions:
+    model: 17685512162743586
+    data: {fileID: 4900000, guid: 2bb1c931d7da6fb428c4157d870d81d2, type: 3}
+    joints:
+    - {fileID: 778967704465632925}
+    - {fileID: 9003713011240634885}
+    - {fileID: 3598207047607158950}
+    - {fileID: 366169889462438020}
+    - {fileID: 4686315660967665729}
+    - {fileID: 3804528620399330671}
+    - {fileID: 2147175168644920728}
+    - {fileID: 1325121481376029609}
+    - {fileID: 6428274998667499675}
+    - {fileID: 3634434549592644874}
+    - {fileID: 6882433164793715776}
+    - {fileID: 4128655425340144849}
+    - {fileID: 2807655005442474052}
+    - {fileID: 4130889791814424716}
+    - {fileID: 2674498251847534099}
+    - {fileID: 8969437229613952007}
+    - {fileID: 7186888961403369419}
+    - {fileID: 3970891350938084968}
+    - {fileID: 1982978664284125322}
+    - {fileID: 1562357250964380025}
+    - {fileID: 7609347786028649145}
+    - {fileID: 5479918947218882047}
+    - {fileID: 777322903044216806}
+    - {fileID: 6343721097088529602}
+    - {fileID: 3982654410877527423}
+    - {fileID: 9016322752766026478}
+    - {fileID: 7534569515129660668}
+    - {fileID: 8450352438940102691}
+    - {fileID: 1898035223742747602}
+    - {fileID: 5171696393042581645}
+    - {fileID: 1552947249747561362}
+    - {fileID: 3820540637617455555}
+    - {fileID: 7156190506789115237}
+    - {fileID: 463601146812909045}
+    - {fileID: 983382264143841280}
+    - {fileID: 8569928439197371795}
+    - {fileID: 2104967495038201913}
+    - {fileID: 3027862001387196596}
+    - {fileID: 1826786878036681631}
+    - {fileID: 2473560576378823798}
+    - {fileID: 4111818824610808429}
+    - {fileID: 5479937768319284831}
+    - {fileID: 1656229243268164140}
+    - {fileID: 6446664919948021385}
+    - {fileID: 2792092271937703334}
+    - {fileID: 4202469558783412533}
+    - {fileID: 8268299392337382530}
+    - {fileID: 3792943320351706636}
+    - {fileID: 5658958309481399834}
+    - {fileID: 3556927261877450403}
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0, y: 0, z: 0}
+    contacts: {x: 0.39, y: 0.43, z: 0.48}
+  contactDepth: {x: 0.61013377, y: 0.8299134, z: 1.2435728}
+  approachFlight: {fileID: 0}
   strikeCapture: {fileID: 4900000, guid: 1a513300014056cee6b923cfc58d7f35, type: 3}
   idleMotion: {fileID: 0}
   strikeMaterial: {fileID: 0}
@@ -33026,13 +33094,13 @@ MonoBehaviour:
   layers:
   - renderer: {fileID: 6469449919980106940}
     original: {fileID: 4300000, guid: eb5bbcda524929c41a12ec2e5325bf75, type: 2}
-    home: {fileID: 4300000, guid: 1ef9724a6d6b0314eb960d46358dcd46, type: 2}
+    home: {fileID: 4300000, guid: 4c3137343a7dc33418c52d72498e82d2, type: 2}
   - renderer: {fileID: 2089758174975984286}
     original: {fileID: 4300000, guid: 624245c1d329c8d4aaeac6ef7ea66221, type: 2}
-    home: {fileID: 4300000, guid: ea6fe25aea5cc8b46bd16ea02b8c890d, type: 2}
+    home: {fileID: 4300000, guid: 30293313b2b6bd44a853455773ae323e, type: 2}
   - renderer: {fileID: 7984996765854702784}
     original: {fileID: 4300000, guid: 3cd4f6960a9922e4c8a7b9095d38ac8a, type: 2}
-    home: {fileID: 4300000, guid: 97c04581182822848b32f6ea32ee1370, type: 2}
+    home: {fileID: 4300000, guid: 1fe99f342338508419c0fa8001fab9bf, type: 2}
   warmth: -0.4
   emphasis: 1.04
   gazeSide: -0.33
@@ -33063,6 +33131,53 @@ MonoBehaviour:
   frontRest: {x: 0.029233279, y: 0.069827914, z: 0}
   backRest: {x: 0.044045918, y: -0.08546725, z: 0}
   thighLength: 0.43340373
+--- !u!114 &20342941492255525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8749247149136638968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b16027dcffe20df40a1c346ffde1f235, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  head: {fileID: 1898035223742747602}
+  neck: {fileID: 366169889462438020}
+  chest: {fileID: 4686315660967665729}
+  pelvis: {fileID: 778967704465632925}
+  leftShoulder: {fileID: 2147175168644920728}
+  rightShoulder: {fileID: 2807655005442474052}
+  leftHip: {fileID: 1982978664284125322}
+  rightHip: {fileID: 6343721097088529602}
+  leftKnee: {fileID: 1562357250964380025}
+  rightKnee: {fileID: 3982654410877527423}
+  strands:
+  - kind: 0
+    nodes:
+    - {fileID: 684045584982840940}
+    - {fileID: 5415914818605226584}
+    - {fileID: 676314652445065439}
+    - {fileID: 4915098319001840263}
+    - {fileID: 2543764337618633025}
+    - {fileID: 7769023095558640021}
+    tip: {x: 0.069336526, y: -0.0000000041836756, z: 0.000000006661139}
+    gravity: 0.74
+    bend: 36
+    backClearance: 0.15
+  - kind: 0
+    nodes:
+    - {fileID: 7120629072111703048}
+    - {fileID: 8956532279953679352}
+    - {fileID: 9145525866982756963}
+    - {fileID: 2481293492137799834}
+    - {fileID: 4445271314460477552}
+    - {fileID: 5246836674120568077}
+    tip: {x: -0.06933642, y: -0.000000016989361, z: 0.0000000032086973}
+    gravity: 0.74
+    bend: 36
+    backClearance: 0.15
 --- !u!4 &8956532279953679352 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 711857480931159377, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
@@ -33071,6 +33186,11 @@ Transform:
 --- !u!4 &8969437229613952007 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8515410107291147602, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
+  m_PrefabInstance: {fileID: 8478862188758322857}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &9003713011240634885 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8549690836703394644, guid: 2a15ac2b1defd8544a51f591444744d4, type: 3}
   m_PrefabInstance: {fileID: 8478862188758322857}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &9016322752766026478 stripped

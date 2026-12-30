@@ -1893,6 +1893,7 @@ GameObject:
   - component: {fileID: 4113998560939920842}
   - component: {fileID: 426890960563413017}
   - component: {fileID: 4339258399618851554}
+  - component: {fileID: 1881387048572950015}
   m_Layer: 0
   m_Name: "\u7261\u4E39\u82B1"
   m_TagString: Untagged
@@ -2606,6 +2607,66 @@ MonoBehaviour:
     tipHeights: {x: 1.3802437, y: 1.3551855, z: 1.24583}
     lengths: {x: 0.38, y: 0.4, z: 0.74}
     contacts: {x: 0.39, y: 0.43, z: 0.55}
+  reactions:
+    model: 1797390959283227
+    data: {fileID: 4900000, guid: e5eb2cd66da93af4f9e337f3c9cb5866, type: 3}
+    joints:
+    - {fileID: 3250868867418126051}
+    - {fileID: 5964752666757915497}
+    - {fileID: 2463005025829720605}
+    - {fileID: 6029001315827359163}
+    - {fileID: 4488859384866082993}
+    - {fileID: 4922173604728071614}
+    - {fileID: 7581861735342525937}
+    - {fileID: 7577067112325738035}
+    - {fileID: 6102920755861242164}
+    - {fileID: 5781988417057681091}
+    - {fileID: 2976422312009258413}
+    - {fileID: 1685159496695676154}
+    - {fileID: 6352390250165299414}
+    - {fileID: 4627168966873342663}
+    - {fileID: 5349675613888674251}
+    - {fileID: 7465778679769307156}
+    - {fileID: 419507472752724168}
+    - {fileID: 445709018452240054}
+    - {fileID: 1903838250996843789}
+    - {fileID: 8735970886870410795}
+    - {fileID: 3100161491270114227}
+    - {fileID: 3875621976327185170}
+    - {fileID: 2713042741046698654}
+    - {fileID: 3094464548444639165}
+    - {fileID: 2513768746826952143}
+    - {fileID: 5771112585680357641}
+    - {fileID: 2343229072526891057}
+    - {fileID: 4878764128838787212}
+    - {fileID: 5542970583613011715}
+    - {fileID: 3209997882369558154}
+    - {fileID: 984126461414297389}
+    - {fileID: 7197647292650705856}
+    - {fileID: 1937044225652254401}
+    - {fileID: 7571692069608087248}
+    - {fileID: 6829663660776683439}
+    - {fileID: 4532419639796714253}
+    - {fileID: 8979549989345755805}
+    - {fileID: 8734662442870609068}
+    - {fileID: 8582397740290694971}
+    - {fileID: 6197243961184679020}
+    - {fileID: 7830783913193311493}
+    - {fileID: 1223558784469619740}
+    - {fileID: 8834851442148986920}
+    - {fileID: 8072255647916929013}
+    - {fileID: 2347963945817547361}
+    - {fileID: 5256783746847548991}
+    - {fileID: 5748531616672156348}
+    - {fileID: 2351359783192494602}
+    - {fileID: 1698838648955217507}
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0.38, y: 0.4, z: 0.74}
+    contacts: {x: 0.39, y: 0.43, z: 0.55}
+  contactDepth: {x: 0.8560948, y: 0.84987456, z: 1.0981137}
   approachFlight: {fileID: 0}
   strikeCapture: {fileID: 0}
   idleMotion: {fileID: 0}
@@ -2657,13 +2718,54 @@ MonoBehaviour:
   layers:
   - renderer: {fileID: 5140605824675099700}
     original: {fileID: 4300000, guid: 25681392e61d7e1429e4a3522a8d6204, type: 2}
-    home: {fileID: 4300000, guid: 8c9a0e0669d4c9646ab14c8cea6c2a25, type: 2}
+    home: {fileID: 4300000, guid: b9ba384cfc7965748aed8060c7ea63b0, type: 2}
   - renderer: {fileID: 5479408821608172008}
     original: {fileID: 4300000, guid: d49ebb5b63965d444b88e7daee61c707, type: 2}
-    home: {fileID: 4300000, guid: d9a537cd66365cf4b942e100fc0cedfe, type: 2}
+    home: {fileID: 4300000, guid: 41297bf438aa1584681a96d58e92aed8, type: 2}
   warmth: 0.37
   emphasis: 0.76
   gazeSide: 0
+--- !u!114 &1881387048572950015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167061313537460998}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b16027dcffe20df40a1c346ffde1f235, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  head: {fileID: 5542970583613011715}
+  neck: {fileID: 6029001315827359163}
+  chest: {fileID: 4488859384866082993}
+  pelvis: {fileID: 3250868867418126051}
+  leftShoulder: {fileID: 7581861735342525937}
+  rightShoulder: {fileID: 6352390250165299414}
+  leftHip: {fileID: 1903838250996843789}
+  rightHip: {fileID: 3094464548444639165}
+  leftKnee: {fileID: 8735970886870410795}
+  rightKnee: {fileID: 2513768746826952143}
+  strands:
+  - kind: 3
+    nodes:
+    - {fileID: 2518742300529971854}
+    - {fileID: 89204130799622820}
+    - {fileID: 3598872707755930888}
+    - {fileID: 7134515227268174097}
+    tip: {x: 0.18439397, y: 0.02777707, z: 0.032078996}
+    gravity: 0.55
+    bend: 14
+  - kind: 3
+    nodes:
+    - {fileID: 3312840785934167275}
+    - {fileID: 4852410115686017727}
+    - {fileID: 1718517841975974217}
+    - {fileID: 3842258144038869726}
+    tip: {x: 0.18385598, y: 0.016181149, z: 0.011855442}
+    gravity: 0.38
+    bend: 11
 --- !u!1 &3203517669909922339
 GameObject:
   m_ObjectHideFlags: 0
@@ -3471,7 +3573,7 @@ SkinnedMeshRenderer:
   m_Quality: 4
   m_UpdateWhenOffscreen: 1
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 4300000, guid: d49ebb5b63965d444b88e7daee61c707, type: 2}
+  m_Mesh: {fileID: 4300000, guid: 41297bf438aa1584681a96d58e92aed8, type: 2}
   m_Bones:
   - {fileID: 2463005025829720605}
   - {fileID: 3250868867418126051}
@@ -4245,7 +4347,7 @@ SkinnedMeshRenderer:
   m_Quality: 4
   m_UpdateWhenOffscreen: 1
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 4300000, guid: 25681392e61d7e1429e4a3522a8d6204, type: 2}
+  m_Mesh: {fileID: 4300000, guid: b9ba384cfc7965748aed8060c7ea63b0, type: 2}
   m_Bones:
   - {fileID: 8735970886870410795}
   - {fileID: 6648951137579520116}
