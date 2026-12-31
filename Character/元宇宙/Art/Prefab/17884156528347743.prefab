@@ -35335,7 +35335,7 @@ PrefabInstance:
     - target: {fileID: -2547673396307076273, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 4da1d145225686644bb76277e8e89844, type: 2}
+      objectReference: {fileID: 4300000, guid: 8aadd4c0e21955540b37874745f924a1, type: 2}
     - target: {fileID: -2547673396307076273, guid: ee43e913185fc1b419e93df13c8f29ce, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -35902,6 +35902,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   authoredModel: 17884156528347743
+  turnTrack:
+    model:
+    data: {fileID: 0}
+    joints: []
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0, y: 0, z: 0}
+    contacts: {x: 0, y: 0, z: 0}
+  reactions:
+    model:
+    data: {fileID: 0}
+    joints: []
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0, y: 0, z: 0}
+    contacts: {x: 0, y: 0, z: 0}
+  contactDepth: {x: 0, y: 0, z: 0}
+  approachFlight: {fileID: 0}
   strikeCapture: {fileID: 4900000, guid: c5e82d0b0cf54434a304dbb261da3f00, type: 3}
   idleMotion: {fileID: 0}
   strikeMaterial: {fileID: 0}
@@ -36135,6 +36157,8 @@ MonoBehaviour:
     fabric: {x: 0, y: 1, z: 0}
     orbit: {x: 0, y: 0, z: 0}
   openStrikeHands: 0
+  fittedBattleStance: 0
+  battleRolls: []
   sharedStrikes: {fileID: 0}
   reactionCapture: {fileID: 4900000, guid: e33f15ded8194955a1f3f1c76899ba3c, type: 3}
   authoredCombo:
@@ -36257,6 +36281,7 @@ MonoBehaviour:
   blinkSurfaces: []
   eyeSurfaces: []
   suppressBlink: 1
+  restsWithEyesClosed: 0
   expressionStrength: 0.14
   locomotion: {fileID: 9100000, guid: fbc8a7a409a14b24bb9d0d47aa4b1bef, type: 2}
   rest:

@@ -30394,7 +30394,7 @@ PrefabInstance:
     - target: {fileID: -6378219076326074724, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: dd5b1bcd1e77a214e94e8dafe600706a, type: 2}
+      objectReference: {fileID: 4300000, guid: 21d335a913b80d44089390ebfce1ae80, type: 2}
     - target: {fileID: -6378219076326074724, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -30570,7 +30570,7 @@ PrefabInstance:
     - target: {fileID: -4812311498747777620, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: e31c4c90742382a4399ee7321f16d1bd, type: 2}
+      objectReference: {fileID: 4300000, guid: 73ef58c09ec85524d8b8c0179eba4ac4, type: 2}
     - target: {fileID: -4812311498747777620, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -30730,7 +30730,7 @@ PrefabInstance:
     - target: {fileID: 2991845670560889734, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Mesh
       value: 
-      objectReference: {fileID: 4300000, guid: 0022d1250cf2c5d4abb6bfda77adf466, type: 2}
+      objectReference: {fileID: 4300000, guid: fe01891fa9040744f94ceb4784f0271d, type: 2}
     - target: {fileID: 2991845670560889734, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}
       propertyPath: m_Quality
       value: 4
@@ -31781,6 +31781,7 @@ MonoBehaviour:
   eyeSurfaces:
   - {fileID: 2974380118552927555}
   suppressBlink: 0
+  restsWithEyesClosed: 0
   expressionStrength: 0.88
   locomotion: {fileID: 9100000, guid: 33ed44c5c7f42c4489b2d12c05f95b52, type: 2}
   rest:
@@ -32147,13 +32148,13 @@ MonoBehaviour:
   layers:
   - renderer: {fileID: 7711382749097386231}
     original: {fileID: 4300000, guid: d09426208efd3e0479de426889cf2fa7, type: 2}
-    home: {fileID: 4300000, guid: dd5b1bcd1e77a214e94e8dafe600706a, type: 2}
+    home: {fileID: 4300000, guid: 21d335a913b80d44089390ebfce1ae80, type: 2}
   - renderer: {fileID: 7349168167599656429}
     original: {fileID: 4300000, guid: 08d3f64891af4fe4f96b1d773422a1bb, type: 2}
-    home: {fileID: 4300000, guid: 0022d1250cf2c5d4abb6bfda77adf466, type: 2}
+    home: {fileID: 4300000, guid: fe01891fa9040744f94ceb4784f0271d, type: 2}
   - renderer: {fileID: 8164861728919444423}
     original: {fileID: 4300000, guid: d502b7beaccd5244ebc522f4367f08f9, type: 2}
-    home: {fileID: 4300000, guid: e31c4c90742382a4399ee7321f16d1bd, type: 2}
+    home: {fileID: 4300000, guid: 73ef58c09ec85524d8b8c0179eba4ac4, type: 2}
   - renderer: {fileID: 7445496602133777663}
     original: {fileID: 4300000, guid: f958190a678a8f5428af716090d008ed, type: 2}
     home: {fileID: 4300000, guid: 5066f220ff0d730408e8a6165d6cfe13, type: 2}
@@ -32185,6 +32186,8 @@ MonoBehaviour:
   rightHip: {fileID: 7051443827680349184}
   leftKnee: {fileID: 3205496217272459707}
   rightKnee: {fileID: 1051473289574194621}
+  leftAnkle: {fileID: 0}
+  rightAnkle: {fileID: 0}
   strands:
   - kind: 1
     nodes:
@@ -32192,12 +32195,14 @@ MonoBehaviour:
     tip: {x: 0.08348509, y: 0.009586054, z: 0}
     gravity: 0.45
     bend: 11
+    backClearance: 0
   - kind: 1
     nodes:
     - {fileID: 2745270474918650207}
     tip: {x: 0.08344655, y: 0.009855049, z: 0}
     gravity: 0.45
     bend: 11
+    backClearance: 0
 --- !u!4 &4909817140096922622 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 602210107931575701, guid: 4303c6c4d4384f949bc4c22b0e8cd194, type: 3}

@@ -31622,7 +31622,7 @@ SkinnedMeshRenderer:
   m_Quality: 4
   m_UpdateWhenOffscreen: 0
   m_SkinnedMotionVectors: 1
-  m_Mesh: {fileID: 4300000, guid: d6b96546f50d1ce4d8382666e5532a7c, type: 2}
+  m_Mesh: {fileID: 4300000, guid: ecac6fb81fc265641af0d27409af8c6d, type: 2}
   m_Bones:
   - {fileID: 8670351647990873693}
   - {fileID: 8888074434044669206}
@@ -31746,6 +31746,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   authoredModel: 17550710793835801
+  turnTrack:
+    model:
+    data: {fileID: 0}
+    joints: []
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0, y: 0, z: 0}
+    contacts: {x: 0, y: 0, z: 0}
+  reactions:
+    model:
+    data: {fileID: 0}
+    joints: []
+    firstTip: {fileID: 0}
+    secondTip: {fileID: 0}
+    lastTip: {fileID: 0}
+    tipHeights: {x: 0, y: 0, z: 0}
+    lengths: {x: 0, y: 0, z: 0}
+    contacts: {x: 0, y: 0, z: 0}
+  contactDepth: {x: 0, y: 0, z: 0}
+  approachFlight: {fileID: 0}
   strikeCapture: {fileID: 4900000, guid: aba9f13d864342e494ff48ffabf51ea9, type: 3}
   idleMotion: {fileID: 4900000, guid: 944a651f6b9445db8d1ef07c241b653f, type: 3}
   strikeMaterial: {fileID: 0}
@@ -31979,6 +32001,8 @@ MonoBehaviour:
     fabric: {x: 0, y: 1, z: 0}
     orbit: {x: 210, y: 0, z: 0}
   openStrikeHands: 0
+  fittedBattleStance: 0
+  battleRolls: []
   sharedStrikes: {fileID: 0}
   reactionCapture: {fileID: 4900000, guid: 1bb34eb169ff4ef2bcc07df3546d7468, type: 3}
   authoredCombo:
@@ -32106,6 +32130,7 @@ MonoBehaviour:
   blinkSurfaces: []
   eyeSurfaces: []
   suppressBlink: 1
+  restsWithEyesClosed: 0
   expressionStrength: 0.14
   locomotion: {fileID: 9100000, guid: d4b832a53781a274f9742bdebaa7ac7e, type: 2}
   rest:
