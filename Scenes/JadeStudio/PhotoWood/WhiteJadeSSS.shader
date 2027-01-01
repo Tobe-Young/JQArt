@@ -82,6 +82,7 @@ Shader "Jade Studio/White Jade SSS"
                     }
                 }
                 Varyings o=LitPassVertex(input);
+                // The inlay mask occupies UV1. UV2 carries the original optical thickness.
                 o.uv=input.staticLightmapUV;
                 return o;
             }
@@ -266,6 +267,7 @@ Shader "Jade Studio/White Jade SSS"
                 InitializeStandardLitSurfaceData(i.uv,s);
                 InputData d;
                 InitializeInputData(i,s.normalTS,d);
+                float3 bench=JadeBenchPoint(d.positionWS);
                 half3 n=normalize(d.normalWS);
                 half3 v=normalize(d.viewDirectionWS);
                 half3 r=reflect(-v,n);
@@ -324,6 +326,13 @@ Shader "Jade Studio/White Jade SSS"
                     half3 body=JadeLinear(_BaseColor.rgb);
                     body*=half3(1.012h,1.005h,1.007h)+inclusions*half3(1.08h,.95h,.81h)+(flecks-.936h)*.265h;
                     half3 stoneLight=JadeScatter(d,key,n,v,mm,density,limb,amount,body);
+                    // A broad window key and a cool edge return, independent of
+                    // the optional URP additional-light pass on mobile.
+                    half window=saturate(dot(n,half3(-.64h,.66h,-.39h)));
+                    half edgeLight=saturate(dot(n,half3(.77h,.45h,.45h)));
+                    half3 softLight=half3(1.0h,.87h,.66h)*(.175h*window)
+                                   +half3(.54h,.76h,.98h)*(.22h*edgeLight*limb);
+                    stoneLight=lerp(stoneLight,stoneLight*.91h+body*softLight,_JadeLift);
                     // This model is Z-up in object space. Feather into the
                     // stepped lid seat at 108-113 mm; the gem is a separate mesh.
                     half knob=smoothstep(.1082,.1130,localPos.z)
@@ -373,8 +382,8 @@ Shader "Jade Studio/White Jade SSS"
                     half3 lightOut=stoneLight*(1.0h-.37h*fresnel+grain*_BumpScale)+reflected;
                     result=JadeOutput(CompressSpecular(lightOut,.72h,.32h));
                     half seatedGold=0;
-                    if((_JadePass.w>.5 || _JadePass.z>.5) && d.positionWS.z<-.176 && optical.y>.65 && optical.y<.82){
-                        float2 patchUV=float2(d.positionWS.x,dot(d.positionWS.yz-float2(.964,-.19),float2(.64,.768375)))/.028+.5;
+                    if((_JadePass.w>.5 || _JadePass.z>.5) && bench.z<-.176 && optical.y>.65 && optical.y<.82){
+                        float2 patchUV=float2(bench.x,dot(bench.yz-float2(.964,-.19),float2(.64,.768375)))/.028+.5;
                         // Preserve a solid channel floor for oblique visitor views.
                         // R is the station along the stroke, B its narrow footprint.
                         half3 track=SAMPLE_TEXTURE2D_LOD(_JadeTrack,sampler_JadeTrack,patchUV,0).rgb;
@@ -411,7 +420,7 @@ Shader "Jade Studio/White Jade SSS"
                 }
                 if(_InlayTipWS.w>0.0){
                     // Millimetre-scale, penumbra-softened contact term, limited to the moving tip.
-                    float3 q=(d.positionWS-_InlayTipWS.xyz)*1000;
+                    float3 q=(bench-_InlayTipWS.xyz)*1000;
                     float3 direction=normalize(float3(.95,-.23,-.26));
                     float along=clamp(dot(q,direction),0,10);
                     float3 delta=q-direction*along;

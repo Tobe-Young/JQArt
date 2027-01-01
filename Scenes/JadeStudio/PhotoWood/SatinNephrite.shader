@@ -42,6 +42,7 @@ Shader "Jade Studio/Satin Nephrite"
             #pragma multi_compile_fragment _ _SCREEN_SPACE_OCCLUSION
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitInput.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitForwardPass.hlsl"
+            #include "WorkshopReflections.hlsl"
             half3 CompressSpecular(half3 c, half knee, half span)
             {
                 half peak=max(c.r,max(c.g,c.b));
@@ -85,6 +86,7 @@ Shader "Jade Studio/Satin Nephrite"
                 InitializeStandardLitSurfaceData(i.uv,s);
                 InputData d;
                 InitializeInputData(i,s.normalTS,d);
+                float3 bench=JadeBenchPoint(d.positionWS);
                 half3 n=normalize(d.normalWS);
                 half3 v=normalize(d.viewDirectionWS);
                 half3 r=reflect(-v,n);
@@ -187,8 +189,8 @@ Shader "Jade Studio/Satin Nephrite"
                     result+=half3(1,.985,.972)*(.115h*amber+.17h*oval+.20h*bounce);
                     
                     result+=half3(1,.981,.952)*(lustre*lerp(.31h,1.0h,detail)+mote*(.032h+.43h*reflected+.07h*satin+.17h*amber)*detail);
-                    if((_JadePass.w>.5 || _JadePass.z>.5) && d.positionWS.z<-.176 && optical.y>.65 && optical.y<.82){
-                        float2 patchUV=float2(d.positionWS.x,dot(d.positionWS.yz-float2(.964,-.19),float2(.64,-.768375)))/.028+.5;
+                    if((_JadePass.w>.5 || _JadePass.z>.5) && bench.z<-.176 && optical.y>.65 && optical.y<.82){
+                        float2 patchUV=float2(bench.x,dot(bench.yz-float2(.964,-.19),float2(.64,-.768375)))/.028+.5;
                         half slot=SAMPLE_TEXTURE2D_LOD(_JadeTrack,sampler_JadeTrack,patchUV,0).b;
                         if(_JadePass.w>.5) clip(.5h-slot);
                         half2 track=SAMPLE_TEXTURE2D_LOD(_JadeTrack,sampler_JadeTrack,patchUV,0).rg;
@@ -212,7 +214,7 @@ Shader "Jade Studio/Satin Nephrite"
                 }
                 if(_InlayTipWS.w>0.0){
                     // Millimetre-scale, penumbra-softened contact term, limited to the moving tip.
-                    float3 q=(d.positionWS-_InlayTipWS.xyz)*1000;
+                    float3 q=(bench-_InlayTipWS.xyz)*1000;
                     float3 direction=normalize(float3(.95,-.23,-.26));
                     float along=clamp(dot(q,direction),0,10);
                     float3 delta=q-direction*along;

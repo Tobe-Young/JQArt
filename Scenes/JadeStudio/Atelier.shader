@@ -36,11 +36,21 @@ Shader "Jade Studio/Atelier"
             #pragma multi_compile _ _ADDITIONAL_LIGHTS_VERTEX _ADDITIONAL_LIGHTS
             #pragma multi_compile_fragment _ _ADDITIONAL_LIGHT_SHADOWS
             #pragma multi_compile_fragment _ _SHADOWS_SOFT _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM _SHADOWS_SOFT_HIGH
+            #pragma multi_compile _ LIGHTMAP_ON
+            #pragma multi_compile _ DIRLIGHTMAP_COMBINED
+            #pragma multi_compile _ LIGHTMAP_SHADOW_MIXING
+            #pragma multi_compile _ SHADOWS_SHADOWMASK
             #pragma multi_compile_fog
             #pragma multi_compile_fragment _ _SCREEN_SPACE_OCCLUSION
             #define _NORMALMAP 1
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitInput.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitForwardPass.hlsl"
+            float4 _JadeFootA, _JadeFootB;
+            half SoleShadow(float2 p, float4 foot)
+            {
+                float2 delta=(p-foot.xy)*float2(8.5,6.2);
+                return (half)(exp2(-dot(delta,delta))*foot.w);
+            }
             half3 CompressSpecular(half3 c, half knee, half span)
             {
                 half peak=max(c.r,max(c.g,c.b));
@@ -127,11 +137,32 @@ Shader "Jade Studio/Atelier"
                     half backfill=pow(saturate(dot(ray,normalize(half3(.8,-.36,-.45)))),5.0h);
                     reflected+=steel*half3(.94,.978,1.02)*(.156h+.36h*softbox+.20h*backfill+.072h*nv+(.35h-rough)*.26h);
                 }else{
-                    s.albedo=tint*colorTex;reflected=s.albedo*.23h;
-                    s.smoothness=clamp(_Smoothness+(.71h-rough),.26h,.57h);
+                    s.albedo=tint*colorTex;
+                    reflected=s.albedo*.055h;
+                    s.smoothness=clamp(_Smoothness+(.71h-rough)*.72h,.23h,.44h);
                 }
                 pbr=UniversalFragmentPBR(d,s).rgb;
                 half3 result=CompressSpecular(pbr,.76h,1.24h)+reflected;
+                if (_DetailAlbedoMapScale>=2.5h)
+                {
+                    // The screen shadow of this forward-only floor can be empty
+                    // in deferred rendering. Read the actual moving casters from
+                    // the main atlas, independently of the baked window lattice.
+                    half vis=1.0h;
+                    if (GetMainLightShadowParams().x > 0)
+                    {
+                        half slice = _CascadeShadowSplitSphereRadii.x > 0 ? ComputeCascadeIndex(d.positionWS) : 0;
+                        float4 coord=mul(_MainLightWorldToShadow[slice],float4(d.positionWS,1));
+                        vis=SampleShadowmap(TEXTURE2D_ARGS(_MainLightShadowmapTexture, sampler_LinearClampCompare),
+                                            coord,GetMainLightShadowSamplingData(),GetMainLightShadowParams(),false);
+                    }
+                    half contact=max(SoleShadow(d.positionWS.xz,_JadeFootA),SoleShadow(d.positionWS.xz,_JadeFootB));
+                    float wall=min(d.positionWS.x+2.53,2.81-d.positionWS.x);
+                    half edge=smoothstep(0,.52,wall);
+                    half window=1-smoothstep(-2.6,2.6,d.positionWS.x);
+                    result*=lerp(.49h,1.0h,vis)*(1.0h-.46h*contact);
+                    result*=lerp(.69h,1.0h,edge)*lerp(.94h,1.13h,window);
+                }
                 return half4(MixFog(result,d.fogCoord),1);
 
             }

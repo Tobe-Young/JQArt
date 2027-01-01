@@ -36,6 +36,10 @@ Shader "Jade Studio/Photographic Timber"
             #pragma multi_compile _ _ADDITIONAL_LIGHTS_VERTEX _ADDITIONAL_LIGHTS
             #pragma multi_compile_fragment _ _ADDITIONAL_LIGHT_SHADOWS
             #pragma multi_compile_fragment _ _SHADOWS_SOFT _SHADOWS_SOFT_LOW _SHADOWS_SOFT_MEDIUM _SHADOWS_SOFT_HIGH
+            #pragma multi_compile _ LIGHTMAP_ON
+            #pragma multi_compile _ DIRLIGHTMAP_COMBINED
+            #pragma multi_compile _ LIGHTMAP_SHADOW_MIXING
+            #pragma multi_compile _ SHADOWS_SHADOWMASK
             #pragma multi_compile_fog
             #pragma multi_compile_fragment _ _SCREEN_SPACE_OCCLUSION
             #define _NORMALMAP 1
@@ -92,6 +96,12 @@ Shader "Jade Studio/Photographic Timber"
                 half3 pbr=UniversalFragmentPBR(d,s).rgb;
                 half3 reflected=half3(1,.839,.68)*(.014h+fres*.125h+rub*.039h)*(side+.6h*glow)*smoothstep(.18h,.72h,s.smoothness);
                 half3 result=CompressSpecular(pbr,.79h,1.27h)+s.albedo*(.105h+.078h*saturate(n.y))+reflected;
+                #if defined(LIGHTMAP_ON)
+                // Ground the skirting under the tall screens. Lightmaps supply
+                // the window bounce as well as the falloff across the room.
+                if(_DetailAlbedoMapScale<.5h)
+                    result*=1.0h-.21h*smoothstep(2.0,2.54,abs(pos.x))*(1.0h-smoothstep(0,.48,pos.y));
+                #endif
                 return half4(MixFog(result,d.fogCoord),1);
             }
             ENDHLSL

@@ -82,6 +82,7 @@ Shader "Jade Studio/Nephrite"
                 InitializeStandardLitSurfaceData(i.uv,s);
                 InputData d;
                 InitializeInputData(i,s.normalTS,d);
+                float3 bench=JadeBenchPoint(d.positionWS);
                 half3 n=normalize(d.normalWS);
                 half3 v=normalize(d.viewDirectionWS);
                 half3 r=reflect(-v,n);
@@ -102,11 +103,11 @@ Shader "Jade Studio/Nephrite"
                 float ribbon=step(.9,_Metallic)*step(i.uv.y,-.5);
                 float honed=ribbon*saturate(-i.uv.y-1);
                 float buffed=(ribbon-honed)*step(.5,_JadePass.z)*step(-.5,_JadePass.y);
-                float grain=HoneGrain(d.positionWS);
+                float grain=HoneGrain(bench);
                 float gloss=lerp(.645,.295,honed)+.223*buffed;
                 s.smoothness=lerp(s.smoothness,gloss-grain*(.045+.128*honed-.04*buffed),ribbon);
                 half3 src=UniversalFragmentPBR(d,s).rgb;
-                float3 p=d.positionWS*8.75;
+                float3 p=bench*8.75;
                 half3 weights=pow(abs(n),4.0h);
                 weights/=max(dot(weights,half3(1,1,1)),.001h);
                 half cloud=dot(weights,half3(SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,p.yz).r,
@@ -118,7 +119,7 @@ Shader "Jade Studio/Nephrite"
                 half3 result=0;
                 // The workshop's pot pieces share one pivot. Table decorations,
                 // loose stones and shelf props keep their original finish.
-                float3 anchor=TransformObjectToWorld(float3(0,0,0))-float3(0,.87,-.136);
+                float3 anchor=JadeBenchPoint(TransformObjectToWorld(float3(0,0,0)))-float3(0,.87,-.136);
                 bool vessel=dot(anchor,anchor)<.0004;
                 if(_Metallic>.9h)
                 {
@@ -157,7 +158,7 @@ Shader "Jade Studio/Nephrite"
                 }
                 if(_InlayTipWS.w>0.0){
                     // Millimetre-scale, penumbra-softened contact term, limited to the moving tip.
-                    float3 q=(d.positionWS-_InlayTipWS.xyz)*1000;
+                    float3 q=(bench-_InlayTipWS.xyz)*1000;
                     float3 direction=normalize(float3(.95,-.23,-.26));
                     float along=clamp(dot(q,direction),0,10);
                     float3 delta=q-direction*along;

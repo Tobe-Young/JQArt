@@ -1,5 +1,12 @@
 #ifndef JADE_WORKSHOP_REFLECTIONS
 #define JADE_WORKSHOP_REFLECTIONS
+// The millimetre layout and the procedural tools use the original bench frame.
+float4x4 _JadeRestFromWorld;
+float _JadeLift;
+float3 JadeBenchPoint(float3 positionWS)
+{
+    return _JadeLift > 0 ? mul(_JadeRestFromWorld,float4(positionWS,1)).xyz : positionWS;
+}
 // All distances in metres. The workshop table is at y = .87.
 // The normal accounts for the reduced view of skylight on the underside;
 // the last few millimetres have additional table contact occlusion.
@@ -42,8 +49,9 @@ half3 WorkshopGold(float3 p, half3 N, half3 V, Light key)
     half lamp=pow(saturate(dot(R,key.direction)),64.0h)*vis;
     half sweep=pow(saturate(dot(half3(abs(R.x),R.y,abs(R.z)),normalize(half3(.82,.32,.51)))),6.0h);
     half glint=dot(pane,half2(.61h,.73h))+.23h*lamp;
-    half grain=WorkshopGoldGrain(p);
+    half grain=WorkshopGoldGrain(JadeBenchPoint(p));
     half3 alloy=half3(.93h,.711h,.336h)*(.275h+.15h*sky+.11h*saturate(dot(N,key.direction))*vis+.324h*sweep);
+    alloy=lerp(alloy,alloy*half3(.94h,.70h,.43h),_JadeLift);
     alloy+=glint*half3(.67h,.62h,.515h);
     half falloff=WorkshopReturn(p,N);
     return min(alloy,half3(.963h,.886h,.712h))*(.54h+.46h*falloff)*(1.0h+.39h*grain);
